@@ -63,7 +63,9 @@ def tags(path):
         return {**found, **counts}
 
 
-folder = Path("/run/pdf")
-pdfs = sorted(folder.rglob("*.pdf"))
-with ProcessPoolExecutor(8) as pool:
-    print(json.dumps({p.relative_to(folder).as_posix(): found for p, found in zip(pdfs, pool.map(tags, pdfs))}))
+if __name__ == "__main__":
+    folder = Path("/run/pdf")
+    pdfs = sorted(folder.rglob("*.pdf"))
+    with ProcessPoolExecutor(8) as pool:
+        found = dict(zip((pdf.relative_to(folder).as_posix() for pdf in pdfs), pool.map(tags, pdfs)))
+    print(json.dumps(found))
