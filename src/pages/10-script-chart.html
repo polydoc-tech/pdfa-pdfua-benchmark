@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Energy report 2026, Mill Street School</title>
+    <style>
+      /*@font Open Sans 400 700*/
+      @page {
+        size: A4;
+        margin: 20mm 22mm;
+      }
+      body {
+        margin: 0;
+        font: 11pt/1.55 "Open Sans", sans-serif;
+        color: #1e2a2f;
+      }
+      h1 {
+        margin: 0 0 2mm;
+        font-size: 22pt;
+      }
+      h2 {
+        margin: 8mm 0 2mm;
+        font-size: 14pt;
+        break-after: avoid;
+      }
+      p {
+        margin: 0 0 3mm;
+      }
+      svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      svg text {
+        font: 12px "Open Sans", sans-serif;
+        fill: #1e2a2f;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Energy report 2026</h1>
+    <p>Mill Street School used 84,200 kWh of electricity in 2026, 11 percent less than in 2025.</p>
+
+    <h2>Electricity per month</h2>
+    <div id="chart"></div>
+    <p id="summary"></p>
+
+    <h2>What made the difference</h2>
+    <p>
+      The lamps in the sports hall were replaced in the Easter holidays. Since May the ventilation runs only
+      while the school is open. Together this saves about 900 kWh in a normal month.
+    </p>
+
+    <script>
+      const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      const usage = [9800, 9100, 8700, 7200, 6100, 5200, 3100, 2900, 6300, 7900, 8800, 9100];
+
+      const NS = "http://www.w3.org/2000/svg";
+      const add = (parent, name, attributes, text) => {
+        const element = document.createElementNS(NS, name);
+        for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+        if (text !== undefined) element.textContent = text;
+        parent.append(element);
+        return element;
+      };
+
+      const highest = months[usage.indexOf(Math.max(...usage))];
+      const lowest = months[usage.indexOf(Math.min(...usage))];
+      const format = (number) => number.toLocaleString("en-GB");
+
+      const svg = add(document.getElementById("chart"), "svg", {
+        viewBox: "0 0 640 280",
+        role: "img",
+        "aria-label":
+          `Bar chart of the electricity used per month in kWh: ` +
+          months.map((month, i) => `${month} ${format(usage[i])}`).join(", "),
+      });
+      for (const value of [0, 2500, 5000, 7500, 10000]) {
+        const y = 240 - value / 50;
+        add(svg, "line", { x1: 50, y1: y, x2: 630, y2: y, stroke: "#cfd8dc" });
+        add(svg, "text", { x: 44, y: y + 4, "text-anchor": "end" }, format(value));
+      }
+      usage.forEach((value, i) => {
+        const x = 62 + i * 48;
+        add(svg, "rect", { x, y: 240 - value / 50, width: 32, height: value / 50, fill: "#2f7f6f" });
+        add(svg, "text", { x: x + 16, y: 260, "text-anchor": "middle" }, months[i]);
+      });
+
+      document.getElementById("summary").textContent =
+        `Most electricity was used in ${highest} (${format(Math.max(...usage))} kWh), ` +
+        `the least in ${lowest} (${format(Math.min(...usage))} kWh).`;
+    </script>
+  </body>
+</html>

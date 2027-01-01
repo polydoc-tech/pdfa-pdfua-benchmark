@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hausordnung in drei Sprachen</title>
+    <style>
+      /*@font Open Sans 400 700*/
+      /*@font Noto Sans Arabic 400 700*/
+      /*@font Noto Sans JP 400*/
+      @page {
+        size: A4;
+        margin: 20mm 22mm;
+      }
+      body {
+        margin: 0;
+        font: 11.5pt/1.6 "Open Sans", sans-serif;
+        color: #1d1d1f;
+      }
+      [lang="ar"] {
+        font-family: "Noto Sans Arabic", sans-serif;
+      }
+      [lang="ja"] {
+        font-family: "Noto Sans JP", sans-serif;
+      }
+      h1 {
+        margin: 0 0 2mm;
+        font-size: 22pt;
+      }
+      h2 {
+        margin: 8mm 0 2mm;
+        font-size: 15pt;
+        break-after: avoid;
+      }
+      p,
+      ul {
+        margin: 0 0 3mm;
+      }
+      table {
+        width: 100%;
+        margin-top: 4mm;
+        border-collapse: collapse;
+      }
+      caption {
+        padding-bottom: 2mm;
+        text-align: left;
+      }
+      th,
+      td {
+        padding: 2mm 3mm;
+        border: 0.3mm solid #b9bec6;
+        text-align: start;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Hausordnung</h1>
+    <p>Diese Seite gibt es auf Deutsch, Arabisch und Japanisch.</p>
+
+    <section>
+      <h2>Auf Deutsch</h2>
+      <p>
+        Bitte schließen Sie die Haustür <strong>nach 22 Uhr</strong> ab. Die Waschküche ist täglich von 7 bis
+        20 Uhr geöffnet.
+      </p>
+      <ul>
+        <li>Müll bitte trennen: Papier, Glas, Restmüll</li>
+        <li>Fahrräder gehören in den Keller, nicht ins Treppenhaus</li>
+        <li><strong>Notruf:</strong> 112</li>
+      </ul>
+    </section>
+
+    <section lang="ar" dir="rtl">
+      <h2>بالعربية</h2>
+      <p>يرجى إغلاق باب المبنى <strong>بعد الساعة 22</strong>. غرفة الغسيل مفتوحة يوميا من الساعة 7 إلى الساعة 20.</p>
+      <ul>
+        <li>يرجى فصل النفايات: الورق والزجاج والنفايات الأخرى</li>
+        <li>مكان الدراجات في القبو وليس على الدرج</li>
+        <li><strong>رقم الطوارئ:</strong> 112</li>
+      </ul>
+    </section>
+
+    <section lang="ja">
+      <h2>日本語</h2>
+      <p><strong>22時以降</strong>は玄関のドアに鍵をかけてください。洗濯室は毎日7時から20時まで使えます。</p>
+      <ul>
+        <li>ごみは紙、ガラス、その他に分けてください</li>
+        <li>自転車は階段ではなく地下室に置いてください</li>
+        <li><strong>緊急電話：</strong>112</li>
+      </ul>
+    </section>
+
+    <table>
+      <caption>
+        Wichtige Wörter
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Deutsch</th>
+          <th scope="col">Arabisch</th>
+          <th scope="col">Japanisch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Schlüssel</th>
+          <td lang="ar" dir="rtl">مفتاح</td>
+          <td lang="ja">鍵</td>
+        </tr>
+        <tr>
+          <th scope="row">Keller</th>
+          <td lang="ar" dir="rtl">قبو</td>
+          <td lang="ja">地下室</td>
+        </tr>
+        <tr>
+          <th scope="row">Fahrrad</th>
+          <td lang="ar" dir="rtl">دراجة</td>
+          <td lang="ja">自転車</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

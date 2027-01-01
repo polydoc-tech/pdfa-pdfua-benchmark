@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Acme Town Council: minutes of&nbsp;10 November 2026</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <style>
+      /*@font Open Sans 300 400 600 700*/
+      @page {
+        size: A4;
+        margin: 16mm 20mm 24mm 20mm;
+
+        @bottom-left {
+          content: "Acme Town Council, minutes of 10 November 2026";
+          font: 10px "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+          color: #6a7282;
+          margin: 6mm 0;
+          border-top: 1px solid #e0e0e0;
+        }
+
+        @bottom-right {
+          content: "Page " counter(page) " of " counter(pages);
+          font: 10px "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+          color: #6a7282;
+          margin: 6mm 0;
+          border-top: 1px solid #e0e0e0;
+        }
+      }
+      @media screen {
+        html {
+          padding: 24px 16px;
+        }
+        body {
+          max-width: 170mm;
+          margin: 0 auto !important;
+        }
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #1e2939;
+        font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      /* Letterhead */
+      .letterhead {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        color: #000;
+      }
+      .issuer {
+        display: flex;
+        align-items: center;
+      }
+      .logo {
+        width: 100px;
+        height: 100px;
+        margin-right: 16px;
+      }
+      .name {
+        font-family:
+          "Open Sans Condensed", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 30px;
+        line-height: 1.2;
+      }
+      .unit {
+        font-size: 12px;
+      }
+      .document {
+        text-align: right;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 40px;
+        font-weight: 300;
+        line-height: 1.15;
+      }
+      .details {
+        margin-left: auto;
+        border-collapse: collapse;
+        font-size: 12px;
+        line-height: 1.35;
+      }
+      .details th,
+      .details td {
+        padding: 1px 0;
+        text-align: right;
+        vertical-align: top;
+        font-weight: normal;
+      }
+      .details th {
+        padding-right: 16px;
+        color: #6a7282;
+      }
+
+      /* Text */
+      p {
+        margin: 0 0 8px;
+        orphans: 3;
+        widows: 3;
+      }
+      .note {
+        margin-top: 24px;
+        font-size: 12px;
+        color: #6a7282;
+      }
+      /* The item number hangs in a column of its own, where a reader looks for it. */
+      section {
+        margin-top: 18px;
+        padding-left: 76px;
+      }
+      h2 {
+        display: flex;
+        margin: 0 0 4px -76px;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.35;
+        color: #000;
+        break-after: avoid;
+      }
+      .number {
+        flex: 0 0 76px;
+        color: #d10000;
+      }
+      ul {
+        margin: 0 0 8px;
+        padding-left: 18px;
+      }
+      .decision {
+        margin: 10px 0;
+        padding: 9px 14px;
+        border-radius: 8px;
+        background-color: #f3f4f6;
+        break-inside: avoid;
+        print-color-adjust: exact;
+      }
+
+      /* Tables */
+      .grid {
+        width: 100%;
+        margin: 10px 0 18px;
+        border-collapse: collapse;
+        font-size: 12px;
+        line-height: 1.4;
+        font-variant-numeric: tabular-nums;
+      }
+      .grid caption {
+        padding-bottom: 6px;
+        text-align: left;
+        color: #6a7282;
+      }
+      .grid th,
+      .grid td {
+        padding: 7px 9px;
+        border-bottom: 1px solid #e0e0e0;
+        text-align: left;
+        vertical-align: top;
+        font-weight: normal;
+      }
+      .grid thead th {
+        background-color: #000;
+        color: #fff;
+        font-weight: bold;
+        print-color-adjust: exact;
+      }
+      .grid tfoot th,
+      .grid tfoot td {
+        border-bottom: 0;
+        background-color: #f3f4f6;
+        font-weight: bold;
+        print-color-adjust: exact;
+      }
+      .grid tr {
+        break-inside: avoid;
+      }
+      .grid {
+        break-inside: avoid;
+      }
+      .grid th:last-child,
+      .grid td:last-child {
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      /* Pictures */
+      .picture {
+        margin: 12px 0;
+        break-inside: avoid;
+      }
+      .picture img {
+        display: block;
+        width: 100%;
+      }
+      .legend {
+        margin-top: 6px;
+        font-size: 12px;
+        color: #6a7282;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="letterhead">
+      <div class="issuer">
+        <img
+          class="logo"
+          alt="Logo"
+          src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTAwcHgiIGhlaWdodD0iMTAwcHgiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB2ZXJzaW9uPSIxLjEiPgo8ZyBpZD0ic3VyZmFjZTEiPgo8cGF0aCBzdHlsZT0iIHN0cm9rZTpub25lO2ZpbGwtcnVsZTpub256ZXJvO2ZpbGw6cmdiKDgyLjM1Mjk0MiUsMCUsMCUpO2ZpbGwtb3BhY2l0eToxOyIgZD0iTSAyMC42NzE4NzUgNzAuMjAzMTI1IEMgMTEuMDg5ODQ0IDU2LjMyNDIxOSAxMi40NjQ4NDQgMzcuMTY0MDYyIDI0LjgxNjQwNiAyNC44MTY0MDYgQyAzNy4xNjQwNjIgMTIuNDY0ODQ0IDU2LjMyNDIxOSAxMS4wODk4NDQgNzAuMjAzMTI1IDIwLjY3MTg3NSBMIDgwLjQ5NjA5NCAxMC4zODI4MTIgQyA2MC44ODI4MTIgLTQuNzUzOTA2IDMyLjYyMTA5NCAtMy4zNDM3NSAxNC42NDA2MjUgMTQuNjM2NzE5IEMgLTMuMzQzNzUgMzIuNjIxMDk0IC00Ljc1MzkwNiA2MC44ODY3MTkgMTAuMzc4OTA2IDgwLjQ5NjA5NCBaIE0gMjAuNjcxODc1IDcwLjIwMzEyNSAiLz4KPHBhdGggc3R5bGU9IiBzdHJva2U6bm9uZTtmaWxsLXJ1bGU6bm9uemVybztmaWxsOnJnYig4Mi4zNTI5NDIlLDAlLDAlKTtmaWxsLW9wYWNpdHk6MTsiIGQ9Ik0gODkuNjE3MTg4IDE5LjUwMzkwNiBMIDc5LjMyODEyNSAyOS43OTY4NzUgQyA4OC45MTAxNTYgNDMuNjc1NzgxIDg3LjUzNTE1NiA2Mi44MzIwMzEgNzUuMTg3NSA3NS4xODM1OTQgQyA2Mi44MzU5MzggODcuNTMxMjUgNDMuNjc1NzgxIDg4LjkxMDE1NiAyOS43OTY4NzUgNzkuMzI4MTI1IEwgMTkuNTAzOTA2IDg5LjYyMTA5NCBDIDM5LjExNzE4OCAxMDQuNzUzOTA2IDY3LjM4MjgxMiAxMDMuMzQzNzUgODUuMzYzMjgxIDg1LjM1OTM3NSBDIDEwMy4zNDM3NSA2Ny4zNzg5MDYgMTA0Ljc1MzkwNiAzOS4xMTcxODggODkuNjE3MTg4IDE5LjUwMzkwNiBaIE0gODkuNjE3MTg4IDE5LjUwMzkwNiAiLz4KPC9nPgo8L3N2Zz4K"
+        />
+        <div>
+          <div class="name">Acme Town Council</div>
+          <div class="unit">Office of the Clerk</div>
+        </div>
+      </div>
+      <div class="document">
+        <h1>Minutes</h1>
+        <table class="details">
+          <tr>
+            <th scope="row">Meeting:</th>
+            <td>Full council</td>
+          </tr>
+          <tr>
+            <th scope="row">Date:</th>
+            <td>10 November 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Time:</th>
+            <td>7.00 pm to 8.25 pm</td>
+          </tr>
+          <tr>
+            <th scope="row">Place:</th>
+            <td>Town Hall, Mill Road</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    
+    <p class="note">Sample document. The council, the places and all figures are made up. Members appear by their seat, not by name.</p>
+    
+
+    
+    
+    <section>
+      <h2><span class="number">26/101</span>&nbsp;Attendance</h2>
+      
+      <p>Seven of nine members were present, so the meeting had a quorum.</p>
+      
+      
+      <ul>
+        
+        <li><strong>Present:</strong> the members for Mill Ward (2, one of them in the chair), Church Ward (3) and Station Ward (2)</li>
+        
+        <li><strong>Apologies:</strong> one member for Mill Ward and one member for Station Ward</li>
+        
+        <li><strong>In attendance:</strong> the town clerk and six members of the public</li>
+        
+      </ul>
+      
+      
+      
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/102</span>&nbsp;Declarations of interest</h2>
+      
+      <p>One member for Church Ward lives next to the site of planning application P/26/0418. The member left the room for that item and did not vote.</p>
+      
+      
+      
+      
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/103</span>&nbsp;Minutes of the last meeting</h2>
+      
+      
+      
+      
+      
+      <p class="decision"><strong>Decision:</strong>&nbsp;The minutes of 13 October 2026 were approved as a correct record. All seven members voted in favour.</p>
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/104</span>&nbsp;Questions from the public</h2>
+      
+      <p>A resident asked when the Weir Lane footbridge would be lit again. The clerk answered that the bridge had reopened on 17 October 2026 and that the lamps would be back by the end of November.</p>
+      
+      <p>A resident asked for a bench on the way to the station. The council took this up under item 26/106.</p>
+      
+      
+      
+      
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/105</span>&nbsp;Planning applications</h2>
+      
+      
+      
+      <table class="grid">
+        <caption>Table 1. The council's comments to the planning authority, with the vote on each</caption>
+        <thead>
+          <tr>
+            
+            <th scope="col">Application</th>
+            
+            <th scope="col">Proposal</th>
+            
+            <th scope="col">Comment</th>
+            
+            <th scope="col">Vote</th>
+            
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            
+            
+            <th scope="row">P/26/0397</th>
+            
+            
+            
+            <td>Single-storey extension, 14 Church Street</td>
+            
+            
+            
+            <td>No objection</td>
+            
+            
+            
+            <td>7 for</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">P/26/0402</th>
+            
+            
+            
+            <td>Solar panels on the Town Hall roof</td>
+            
+            
+            
+            <td>Support</td>
+            
+            
+            
+            <td>7 for</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">P/26/0418</th>
+            
+            
+            
+            <td>Two new houses behind 3 Mill Road</td>
+            
+            
+            
+            <td>Objection: access too narrow for a fire engine</td>
+            
+            
+            
+            <td>5 for, 1 against</td>
+            
+            
+          </tr>
+          
+        </tbody>
+        
+      </table>
+      
+      
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/106</span>&nbsp;Mill Green: path and seating</h2>
+      
+      <p>The clerk presented the plan in figure 1. The new path is 1.8 metres wide and has no steps, so people can use it with a wheelchair or a pram. The quote for the path and three benches is &pound;11,640.</p>
+      
+      
+      
+      
+      <div class="picture">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1ODAgMjE0IiBmb250LWZhbWlseT0iJ09wZW4gU2FucycsICdIZWx2ZXRpY2EgTmV1ZScsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiPjxyZWN0IHdpZHRoPSI1ODAiIGhlaWdodD0iMjE0IiByeD0iMTAiIGZpbGw9IiNmM2Y0ZjYiLz48cGF0aCBkPSJNMjEyIDE1MGMtNi0zMCAyOC00NCA2Mi00MCA0MCA0IDc0IDE4IDY2IDQ2LTYgMjQtNTAgMzAtODQgMjgtMjYtMi00MC0xNC00NC0zNHoiIGZpbGw9IiNkYmUzZWMiIHN0cm9rZT0iIzk5YTFhZiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNMCAxMjhDOTAgMTI4IDEyOCA3MiAyMzAgNzJTNDIwIDk2IDU4MCA1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDEwMDAwIiBzdHJva2Utd2lkdGg9IjIwIi8+PHBhdGggZD0iTTAgMTI4QzkwIDEyOCAxMjggNzIgMjMwIDcyUzQyMCA5NiA1ODAgNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxNiIvPjxjaXJjbGUgY3g9IjY2IiBjeT0iOTIiIHI9IjExIi8+PGNpcmNsZSBjeD0iMjcyIiBjeT0iNDYiIHI9IjExIi8+PGNpcmNsZSBjeD0iNDUyIiBjeT0iNTIiIHI9IjExIi8+PGcgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjx0ZXh0IHg9IjY2IiB5PSI5Ni41Ij4xPC90ZXh0Pjx0ZXh0IHg9IjI3MiIgeT0iNTAuNSI+MjwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjU2LjUiPjM8L3RleHQ+PC9nPjx0ZXh0IHg9IjI3NiIgeT0iMTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Qb25kPC90ZXh0Pjx0ZXh0IHg9IjEyIiB5PSIxNjIiPk1pbGwgUm9hZCBnYXRlPC90ZXh0Pjx0ZXh0IHg9IjU2OCIgeT0iOTYiIHRleHQtYW5jaG9yPSJlbmQiPlN0YXRpb24gZ2F0ZTwvdGV4dD48L3N2Zz4=" alt="Plan of Mill Green. A new path runs from the Mill Road gate in the west, past the pond, to the station gate in the east. Three benches stand along it: one at the gate, one at the pond and one halfway to the station." />
+        <p class="legend">Figure 1. Plan of Mill Green with the new path. 1 to 3: benches. Not to scale.</p>
+      </div>
+      
+      
+      <p class="decision"><strong>Decision:</strong>&nbsp;The council accepted the quote of &pound;11,640 and pays it from the open spaces reserve. Six members voted in favour, one abstained.</p>
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/107</span>&nbsp;Finance</h2>
+      
+      
+      
+      <table class="grid">
+        <caption>Table 2. Payments approved, in pounds, including VAT</caption>
+        <thead>
+          <tr>
+            
+            <th scope="col">Paid for</th>
+            
+            <th scope="col">Budget line</th>
+            
+            <th scope="col">Amount</th>
+            
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            
+            
+            <th scope="row">Grass cutting, October</th>
+            
+            
+            
+            <td>Open spaces</td>
+            
+            
+            
+            <td>412.50</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">Electricity, Town Hall</th>
+            
+            
+            
+            <td>Buildings</td>
+            
+            
+            
+            <td>238.17</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">Repair of the bus shelter roof</th>
+            
+            
+            
+            <td>Street furniture</td>
+            
+            
+            
+            <td>684.00</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">Printing of the town newsletter</th>
+            
+            
+            
+            <td>Communication</td>
+            
+            
+            
+            <td>196.80</td>
+            
+            
+          </tr>
+          
+        </tbody>
+        
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="2">Total</th>
+            <td>1,531.47</td>
+          </tr>
+        </tfoot>
+        
+      </table>
+      
+      
+      
+      <p class="decision"><strong>Decision:</strong>&nbsp;The payments in table 2 were approved. All seven members voted in favour.</p>
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/108</span>&nbsp;Actions</h2>
+      
+      
+      
+      <table class="grid">
+        <caption>Table 3. Who does what, and by when</caption>
+        <thead>
+          <tr>
+            
+            <th scope="col">Action</th>
+            
+            <th scope="col">Who</th>
+            
+            <th scope="col">By</th>
+            
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            
+            
+            <th scope="row">Send the comments on the three applications</th>
+            
+            
+            
+            <td>Clerk</td>
+            
+            
+            
+            <td>13 November 2026</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">Order the path and the benches for Mill Green</th>
+            
+            
+            
+            <td>Clerk</td>
+            
+            
+            
+            <td>20 November 2026</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">Check that the footbridge lamps work</th>
+            
+            
+            
+            <td>A member for Mill Ward</td>
+            
+            
+            
+            <td>30 November 2026</td>
+            
+            
+          </tr>
+          
+          <tr>
+            
+            
+            <th scope="row">Draft the budget for 2027/28</th>
+            
+            
+            
+            <td>Finance group</td>
+            
+            
+            
+            <td>1 December 2026</td>
+            
+            
+          </tr>
+          
+        </tbody>
+        
+      </table>
+      
+      
+      
+    </section>
+    
+    <section>
+      <h2><span class="number">26/109</span>&nbsp;Next meeting</h2>
+      
+      <p>The council meets again on Tuesday 8 December 2026 at 7.00 pm in the Town Hall. The meeting is open to the public.</p>
+      
+      <p>These minutes are also a web page: <a href="https://docs.polydoc.tech/compliance-examples/council-minutes/">read the minutes of 10 November 2026 online</a>.</p>
+      
+      
+      
+      
+      
+    </section>
+    
+  </body>
+</html>

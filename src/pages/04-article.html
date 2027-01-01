@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Moving a library catalogue without closing the library</title>
+    <style>
+      /*@font Open Sans 400 400i 700 700i*/
+      @page {
+        size: A4;
+        margin: 22mm 24mm;
+      }
+      body {
+        margin: 0;
+        font: 11pt/1.55 "Open Sans", sans-serif;
+        color: #1c2430;
+      }
+      h1 {
+        margin: 0 0 4mm;
+        font-size: 24pt;
+        line-height: 1.2;
+      }
+      h2 {
+        margin: 8mm 0 2mm;
+        font-size: 15pt;
+        break-after: avoid;
+      }
+      h3 {
+        margin: 5mm 0 1mm;
+        font-size: 12pt;
+        break-after: avoid;
+      }
+      p,
+      ul,
+      ol {
+        margin: 0 0 3mm;
+      }
+      li {
+        margin-bottom: 1mm;
+      }
+      a {
+        color: #0b57a4;
+      }
+      .lead {
+        font-size: 13pt;
+        color: #465364;
+      }
+      blockquote {
+        margin: 5mm 0;
+        padding: 0 0 0 5mm;
+        border-left: 1mm solid #0b57a4;
+        font-style: italic;
+      }
+      .notes {
+        margin-top: 10mm;
+        border-top: 0.3mm solid #c3cad3;
+        padding-top: 3mm;
+        font-size: 9.5pt;
+      }
+    </style>
+  </head>
+  <body>
+    <article>
+      <h1>Moving a library catalogue without closing the library</h1>
+      <p class="lead">
+        The city library of Northwick moved 412,000 records to a new catalogue in one weekend. This is
+        what the team planned, what went wrong, and what it would do again.
+      </p>
+      <nav aria-label="Contents">
+        <ul>
+          <li><a href="#why">Why move at all</a></li>
+          <li><a href="#plan">The plan</a></li>
+          <li><a href="#weekend">The weekend</a></li>
+          <li><a href="#lessons">Four lessons</a></li>
+        </ul>
+      </nav>
+
+      <h2 id="why">Why move at all</h2>
+      <p>
+        The old catalogue ran on a server from 2009. It was <strong>slow</strong>, its search did not
+        find names with accents, and the vendor had announced the <em>end of support</em> for June. A
+        reader who searched for <em lang="fr">Les Misérables</em> without the accent found nothing.
+      </p>
+      <p>
+        The team looked at three products. It chose the one that could import records in
+        <a href="https://www.loc.gov/marc/">MARC 21</a>, the format that libraries have used since the
+        1960s<a href="#note-1" aria-label="Note 1"><sup>1</sup></a>. The other two asked for a
+        spreadsheet, and <strong><em>nobody</em></strong> wanted to flatten 412,000 records into one.
+      </p>
+
+      <h2 id="plan">The plan</h2>
+      <p>The work was split into three parts, each with one person in charge:</p>
+      <ol>
+        <li>
+          <strong>Clean up.</strong> Merge double records and repair broken dates
+          <ul>
+            <li>19,300 double records, found by <abbr title="International Standard Book Number">ISBN</abbr></li>
+            <li>2,150 dates such as <em>19??</em> or <em>n.d.</em></li>
+          </ul>
+        </li>
+        <li><strong>Rehearse.</strong> Run the whole import twice, on a copy</li>
+        <li>
+          <strong>Switch.</strong> Do it on a weekend, with the
+          <a href="https://example.org/rollback">way back</a> written down
+        </li>
+      </ol>
+      <h3>What was left out</h3>
+      <p>
+        Cover pictures, reading lists and old reservations stayed behind. The team told the readers
+        <a href="#lessons">six weeks before</a> and offered a download of each list.
+      </p>
+
+      <h2 id="weekend">The weekend</h2>
+      <p>
+        The import started on Friday at 18:00 and was expected to take nine hours. After two hours it had
+        done <strong>4 percent</strong>. The cause was an index that was rebuilt after every single
+        record. With the index switched off, the rest took six hours.
+      </p>
+      <blockquote>
+        <p>We had rehearsed with the index off and never wrote that down. That one line cost us a night.</p>
+      </blockquote>
+      <p>On Sunday the checks ran:</p>
+      <ul>
+        <li>the number of records, per branch and per language</li>
+        <li>500 records picked at random and compared <em>by hand</em></li>
+        <li>the 50 most frequent searches, before and after</li>
+        <li>one loan and one return at every desk, with a <a href="https://example.org/test-card">test card</a></li>
+      </ul>
+
+      <h2 id="lessons">Four lessons</h2>
+      <ol>
+        <li><strong>Write the rehearsal down</strong>, also the parts that seem obvious.</li>
+        <li>Clean up <em>before</em> the move. Afterwards nobody has the time.</li>
+        <li>Tell the readers early, and say what they will lose.</li>
+        <li>Keep the old system readable for a year. The team needed it <strong>eleven times</strong>.</li>
+      </ol>
+      <p>
+        The library opened on Monday at 9:00, as on any other Monday. The first search was for a
+        cookbook.
+      </p>
+
+      <section class="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">Notes</h2>
+        <p id="note-1">
+          1. MARC stands for <em>machine-readable cataloging</em>. The number 21 was added in 1999.
+          <a href="#why">Back to the text</a>
+        </p>
+      </section>
+    </article>
+  </body>
+</html>

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en-IE">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Statement of Fees,&nbsp;Everyday Account,&nbsp;Acme Bank</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <style>
+      /*@font Liberation Sans 400 700*/
+      @page {
+        size: A4;
+        margin: 18mm 20mm 22mm 20mm;
+
+        @bottom-center {
+          content: "Page " counter(page) " of " counter(pages);
+          font: 11pt "Liberation Sans", sans-serif;
+          color: #000;
+        }
+      }
+      @media screen {
+        html {
+          padding: 24px 16px;
+        }
+        body {
+          max-width: 170mm;
+          margin: 0 auto !important;
+        }
+      }
+      /* Font, sizes and grey tones follow the annex of Regulation (EU) 2018/33. */
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        color: #000;
+        font: 11pt/1.35 "Liberation Sans", sans-serif;
+      }
+
+      .top {
+        display: grid;
+        grid-template-columns: 24mm 1fr 24mm;
+        align-items: center;
+        margin: 0 0 9mm;
+      }
+      .top img,
+      .top svg { display: block; width: 24mm; height: 24mm; }
+
+      h1 { margin: 0; text-align: center; font-size: 16pt; }
+      h2 { margin: 8mm 0 2.5mm; font-size: 14pt; line-height: 1.25; break-after: avoid; }
+
+      p { margin: 0 0 1mm; }
+      .address { margin-bottom: 5mm; }
+
+      .intro { margin: 5mm 0 0; padding-left: 5mm; line-height: 1.15; }
+      .intro li { margin-bottom: 10pt; }
+
+      table { width: 100%; border-collapse: collapse; }
+      th, td { border: 0.25mm solid #000; padding: 1.6mm 2mm; text-align: left; vertical-align: top; }
+      th { font-weight: bold; }
+      tr { break-inside: avoid; }
+      tbody { break-inside: avoid; }
+
+      .account th { width: 48mm; font-weight: normal; }
+
+      .summary { margin: 0 0 4mm; break-inside: avoid; }
+      .summary th, .summary td { background: rgb(191, 191, 191); font-size: 12pt; font-weight: bold; padding: 2.4mm 2mm; }
+      .summary th { border-right: 0; }
+      .summary td { border-left: 0; }
+
+      .detail thead th, .detail thead td, .detail tfoot th, .detail tfoot td { background: rgb(166, 166, 166); }
+      .detail thead th { text-align: center; vertical-align: middle; }
+      .detail tfoot th, .detail tfoot td { font-weight: bold; }
+      .fees thead tr:last-child th:first-child { width: 62mm; }
+      .detail .group { background: rgb(191, 191, 191); font-size: 12pt; }
+      .detail .kind { display: block; font-weight: normal; }
+
+      .together { break-inside: avoid; }
+
+      .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .total { font-weight: bold; }
+      .interest td:first-child { width: 90mm; }
+    </style>
+  </head>
+  <body>
+    
+    <div class="top">
+      <img alt="Acme Bank" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTAwcHgiIGhlaWdodD0iMTAwcHgiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB2ZXJzaW9uPSIxLjEiPgo8ZyBpZD0ic3VyZmFjZTEiPgo8cGF0aCBzdHlsZT0iIHN0cm9rZTpub25lO2ZpbGwtcnVsZTpub256ZXJvO2ZpbGw6cmdiKDgyLjM1Mjk0MiUsMCUsMCUpO2ZpbGwtb3BhY2l0eToxOyIgZD0iTSAyMC42NzE4NzUgNzAuMjAzMTI1IEMgMTEuMDg5ODQ0IDU2LjMyNDIxOSAxMi40NjQ4NDQgMzcuMTY0MDYyIDI0LjgxNjQwNiAyNC44MTY0MDYgQyAzNy4xNjQwNjIgMTIuNDY0ODQ0IDU2LjMyNDIxOSAxMS4wODk4NDQgNzAuMjAzMTI1IDIwLjY3MTg3NSBMIDgwLjQ5NjA5NCAxMC4zODI4MTIgQyA2MC44ODI4MTIgLTQuNzUzOTA2IDMyLjYyMTA5NCAtMy4zNDM3NSAxNC42NDA2MjUgMTQuNjM2NzE5IEMgLTMuMzQzNzUgMzIuNjIxMDk0IC00Ljc1MzkwNiA2MC44ODY3MTkgMTAuMzc4OTA2IDgwLjQ5NjA5NCBaIE0gMjAuNjcxODc1IDcwLjIwMzEyNSAiLz4KPHBhdGggc3R5bGU9IiBzdHJva2U6bm9uZTtmaWxsLXJ1bGU6bm9uemVybztmaWxsOnJnYig4Mi4zNTI5NDIlLDAlLDAlKTtmaWxsLW9wYWNpdHk6MTsiIGQ9Ik0gODkuNjE3MTg4IDE5LjUwMzkwNiBMIDc5LjMyODEyNSAyOS43OTY4NzUgQyA4OC45MTAxNTYgNDMuNjc1NzgxIDg3LjUzNTE1NiA2Mi44MzIwMzEgNzUuMTg3NSA3NS4xODM1OTQgQyA2Mi44MzU5MzggODcuNTMxMjUgNDMuNjc1NzgxIDg4LjkxMDE1NiAyOS43OTY4NzUgNzkuMzI4MTI1IEwgMTkuNTAzOTA2IDg5LjYyMTA5NCBDIDM5LjExNzE4OCAxMDQuNzUzOTA2IDY3LjM4MjgxMiAxMDMuMzQzNzUgODUuMzYzMjgxIDg1LjM1OTM3NSBDIDEwMy4zNDM3NSA2Ny4zNzg5MDYgMTA0Ljc1MzkwNiAzOS4xMTcxODggODkuNjE3MTg4IDE5LjUwMzkwNiBaIE0gODkuNjE3MTg4IDE5LjUwMzkwNiAiLz4KPC9nPgo8L3N2Zz4K" />
+      <h1>Statement of Fees</h1>
+      <svg viewBox="0 0 100 100" role="img" aria-label="Common symbol for the statement of fees: a magnifying glass over a page with coins">
+        <rect width="100" height="100" fill="#003399"/>
+        <path d="M74 80 82 74 100 91V100H93z" fill="#fff"/>
+        <circle cx="48" cy="49" r="34" fill="none" stroke="#fff" stroke-width="11"/>
+        <path d="M35 31H55L62 38V67H35zM55 31V38H62" fill="none" stroke="#ffcc00" stroke-width="2"/>
+        <g fill="none" stroke="#ffcc00" stroke-width="1.6">
+          <ellipse cx="44" cy="39" rx="3.6" ry="1.7"/><path d="M40.4 39v6c0 1 1.6 1.7 3.6 1.7s3.6-.7 3.6-1.7v-6M40.4 42c0 1 1.6 1.7 3.6 1.7s3.6-.7 3.6-1.7"/>
+          <circle cx="50.5" cy="46.5" r="3" fill="#003399"/>
+        </g>
+        <path d="M39 53H58M39 57.5H58M39 62H58" stroke="#ffcc00" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <p><strong>Acme Bank</strong></p>
+    <p class="address">1 Example Quay, Weirby<br />Telephone 000 000 0000, help@bank.example</p>
+    <p><strong>Sample Customer</strong></p>
+    <p class="address">14 Church Street, Weirby</p>
+
+    <table class="account">
+      <tbody>
+        <tr><th scope="row">Account</th><td><strong>Everyday Account</strong></td></tr>
+        <tr><th scope="row">Account identification</th><td>Account number 0000 1234, sort code 00-00-00</td></tr>
+        <tr><th scope="row">Period</th><td>From&nbsp;1 January 2025&nbsp;to&nbsp;31 December 2025</td></tr>
+        <tr><th scope="row">Date</th><td>12 January 2026</td></tr>
+      </tbody>
+    </table>
+
+    <ul class="intro">
+      <li>This document provides you with an overview of all the fees for services linked to your payment account during the period shown above.</li>
+      <li>It also informs you about any interest you may have paid or earned during this time.</li>
+      <li>Information on individual transactions and account balance can be found on your account statements.</li>
+    </ul>
+
+    <h2>Summary of fees and interest</h2>
+    <table class="summary"><tbody><tr><th scope="row">Total fees paid (total package of services fees and total fees paid)</th><td class="num">EUR 124.50</td></tr></tbody></table>
+    <table class="summary"><tbody><tr><th scope="row">Total interest paid</th><td class="num">EUR 4.38</td></tr></tbody></table>
+    <table class="summary"><tbody><tr><th scope="row">Total interest earned</th><td class="num">EUR 1.85</td></tr></tbody></table>
+
+    <h2>Detailed statement of fees paid on the account</h2>
+    <table class="detail fees">
+      <thead>
+        <tr><th scope="colgroup" colspan="2">Service</th><th scope="colgroup" colspan="3">Fee</th></tr>
+        <tr>
+          <th scope="col">Service</th>
+          <th scope="col">Number of times the service was used</th>
+          <th scope="col">Unit fee</th>
+          <th scope="col">Number of times the fee was charged</th>
+          <th scope="col">Total</th>
+        </tr>
+      </thead>
+      
+      <tbody>
+        <tr><th scope="rowgroup" colspan="5" class="group">General account services</th></tr>
+        
+        <tr><th scope="row">Maintaining the account</th><td class="num">12</td><td class="num">EUR 4.00</td><td class="num">12</td><td class="num total">EUR 48.00</td></tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr><th scope="rowgroup" colspan="5" class="group">Payments (excluding cards)</th></tr>
+        
+        <tr><th scope="row">Credit transfer <span class="kind">Ordered in a branch</span></th><td class="num">3</td><td class="num">EUR 2.50</td><td class="num">3</td><td class="num total">EUR 7.50</td></tr>
+        
+        <tr><th scope="row">Standing order <span class="kind">Set-up</span></th><td class="num">2</td><td class="num">EUR 3.00</td><td class="num">2</td><td class="num total">EUR 6.00</td></tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr><th scope="rowgroup" colspan="5" class="group">Cards and cash</th></tr>
+        
+        <tr><th scope="row">Providing a debit card</th><td class="num">1</td><td class="num">EUR 12.00</td><td class="num">1</td><td class="num total">EUR 12.00</td></tr>
+        
+        <tr><th scope="row">Cash withdrawal <span class="kind">At another bank's machine</span></th><td class="num">18</td><td class="num">EUR 0.50</td><td class="num">18</td><td class="num total">EUR 9.00</td></tr>
+        
+        <tr><th scope="row">Cash withdrawal <span class="kind">In another currency</span></th><td class="num">4</td><td class="num">EUR 3.50</td><td class="num">4</td><td class="num total">EUR 14.00</td></tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr><th scope="rowgroup" colspan="5" class="group">Overdrafts and related services</th></tr>
+        
+        <tr><th scope="row">Overdraft <span class="kind">Yearly renewal</span></th><td class="num">1</td><td class="num">EUR 20.00</td><td class="num">1</td><td class="num total">EUR 20.00</td></tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr><th scope="rowgroup" colspan="5" class="group">Other services</th></tr>
+        
+        <tr><th scope="row">Copy of a statement by post</th><td class="num">2</td><td class="num">EUR 4.00</td><td class="num">2</td><td class="num total">EUR 8.00</td></tr>
+        
+      </tbody>
+      
+      <tfoot>
+        <tr><th scope="row" colspan="4">Total fees paid</th><td class="num">EUR 124.50</td></tr>
+      </tfoot>
+    </table>
+
+    
+    <div class="together">
+      <h2>Detail of interest paid on the account</h2>
+      <table class="detail interest">
+        <thead><tr><td>&nbsp;</td><th scope="col">Interest rate</th><th scope="col">Interest</th></tr></thead>
+        <tbody>
+          
+          <tr><th scope="row">Overdraft <span class="kind">1 January to 30 June 2025</span></th><td class="num">9.50%</td><td class="num total">EUR 3.12</td></tr>
+          
+          <tr><th scope="row">Overdraft <span class="kind">1 July to 31 December 2025</span></th><td class="num">8.75%</td><td class="num total">EUR 1.26</td></tr>
+          
+        </tbody>
+        <tfoot><tr><th scope="row" colspan="2">Total interest paid</th><td class="num">EUR 4.38</td></tr></tfoot>
+      </table>
+
+      <h2>Detail of interest earned on the account</h2>
+      <table class="detail interest">
+        <thead><tr><td>&nbsp;</td><th scope="col">Interest rate</th><th scope="col">Interest</th></tr></thead>
+        <tbody>
+          
+          <tr><th scope="row">Everyday Account</th><td class="num">0.10%</td><td class="num total">EUR 1.85</td></tr>
+          
+        </tbody>
+        <tfoot><tr><th scope="row" colspan="2">Total interest earned</th><td class="num">EUR 1.85</td></tr></tfoot>
+      </table>
+    </div>
+  </body>
+</html>

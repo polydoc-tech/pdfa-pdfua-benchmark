@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lumen desk lamp, product sheet</title>
+    <style>
+      /*@font Open Sans 400 700*/
+      @page {
+        size: A4;
+        margin: 16mm 18mm;
+      }
+      body {
+        margin: 0;
+        font: 11pt/1.5 "Open Sans", sans-serif;
+        color: #20242c;
+      }
+      header {
+        padding: 9mm 8mm;
+        background: linear-gradient(120deg, #24304f, #6b4fa0 60%, #e08a5b);
+        color: #ffffff;
+      }
+      header img {
+        display: block;
+        width: 42mm;
+        height: auto;
+        margin-bottom: 5mm;
+      }
+      h1 {
+        margin: 0;
+        font-size: 24pt;
+        line-height: 1.2;
+      }
+      header p {
+        margin: 1mm 0 0;
+      }
+      h2 {
+        margin: 8mm 0 2mm;
+        font-size: 14pt;
+        break-after: avoid;
+      }
+      p {
+        margin: 0 0 3mm;
+      }
+      .product {
+        display: block;
+        width: 78mm;
+        height: auto;
+        margin: 6mm auto;
+      }
+      .muted {
+        opacity: 0.6;
+      }
+      .plan {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .colours img {
+        width: 30mm;
+        height: auto;
+        margin-right: 4mm;
+      }
+      .colours img.soldout {
+        opacity: 0.35;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="@image lumen-logo.png" width="420" height="120" alt="Lumen" />
+      <h1>Desk lamp L2</h1>
+      <p>Warm light, one button, ten years of spare parts</p>
+    </header>
+    <main>
+      <img
+        class="product"
+        src="@image lamp.png"
+        width="780"
+        height="780"
+        alt="Drawing of the lamp: a round foot, a thin arm with one joint, and a cone-shaped orange shade that casts light downwards"
+      />
+      <h2>Made to be repaired</h2>
+      <p>
+        The lamp is held together by six screws. The light source, the switch and the cable can be changed
+        with the tool in the box. All parts are in stock until 2036.
+      </p>
+      <p class="muted">Drawings are not to scale. The colour of the shade can differ slightly.</p>
+
+      <h2>Dimensions</h2>
+      <svg
+        class="plan"
+        viewBox="0 0 640 260"
+        role="img"
+        aria-label="Side view with dimensions: 48 centimetres high, 36 centimetres wide, the foot is 18 centimetres across"
+      >
+        <g fill="none" stroke="#24304f" stroke-width="3">
+          <path d="M220 220h110M275 220V120L400 50" />
+          <path d="M380 40l60 30-50 50z" fill="#e08a5b" />
+          <path d="M140 40v180M130 40h20M130 220h20" stroke-width="1.5" />
+          <path d="M220 245h220M220 238v14M440 238v14" stroke-width="1.5" />
+        </g>
+        <g font-family="Open Sans, sans-serif" font-size="16" fill="#20242c">
+          <text x="80" y="136">48 cm</text>
+          <text x="305" y="236">36 cm</text>
+        </g>
+      </svg>
+
+      <h2>Colours</h2>
+      <p>Orange and blue are in stock. Green is sold out until March.</p>
+      <p class="colours">
+        <img src="@image shade-orange.png" width="300" height="200" alt="Orange shade" />
+        <img src="@image shade-blue.png" width="300" height="200" alt="Blue shade" />
+        <img class="soldout" src="@image shade-green.png" width="300" height="200" alt="Green shade, sold out" />
+      </p>
+    </main>
+  </body>
+</html>

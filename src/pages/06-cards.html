@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Service status, December 2026</title>
+    <style>
+      /*@font Open Sans 400 700*/
+      @page {
+        size: A4;
+        margin: 16mm;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font: 10.5pt/1.5 "Open Sans", sans-serif;
+        color: #1f2933;
+      }
+      h1 {
+        margin: 0 0 1mm;
+        font-size: 22pt;
+      }
+      h2 {
+        margin: 8mm 0 3mm;
+        font-size: 14pt;
+      }
+      h3 {
+        margin: 0 0 1mm;
+        font-size: 11pt;
+      }
+      p {
+        margin: 0;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5mm;
+      }
+      .card {
+        padding: 5mm;
+        border-radius: 3mm;
+        background: #eef4fb;
+        box-shadow: 0 1mm 3mm rgba(16, 42, 67, 0.25);
+      }
+      .card .number {
+        font-size: 20pt;
+        font-weight: 700;
+        color: #0b5cab;
+      }
+      .notice {
+        margin-bottom: 4mm;
+        padding: 4mm 5mm 4mm 15mm;
+        border: 0.3mm solid #f0b429;
+        border-radius: 2mm;
+        background: #fffbea;
+        position: relative;
+        break-inside: avoid;
+      }
+      .notice::before {
+        content: "!";
+        position: absolute;
+        left: 4mm;
+        top: 4mm;
+        width: 7mm;
+        height: 7mm;
+        border-radius: 50%;
+        background: #f0b429;
+        color: #ffffff;
+        font-weight: 700;
+        line-height: 7mm;
+        text-align: center;
+      }
+      .notice.info {
+        border-color: #2186eb;
+        background: #e6f6ff;
+      }
+      .notice.info::before {
+        content: "i";
+        background: #2186eb;
+      }
+      .steps {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .steps li {
+        margin-bottom: 2mm;
+        padding-left: 7mm;
+        position: relative;
+      }
+      .steps li::before {
+        content: "+";
+        position: absolute;
+        left: 1mm;
+        color: #0b5cab;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Service status, December 2026</h1>
+      <p>Harbour Hosting, report for customers</p>
+    </header>
+    <main>
+      <h2>The month in numbers</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Uptime</h3>
+          <p class="number">99.97%</p>
+          <p>13 minutes of downtime in 31 days</p>
+        </div>
+        <div class="card">
+          <h3>Response time</h3>
+          <p class="number">184 ms</p>
+          <p>Median of all requests, 21 ms less than in November</p>
+        </div>
+        <div class="card">
+          <h3>Tickets</h3>
+          <p class="number">312</p>
+          <p>Half of them answered within 40 minutes</p>
+        </div>
+      </div>
+
+      <h2>What happened</h2>
+      <div class="notice">
+        <h3>Short outage on 9 December</h3>
+        <p>
+          A faulty network card made 4 percent of the websites unreachable from 14:02 to 14:15. The card was
+          replaced the same day.
+        </p>
+      </div>
+      <div class="notice info">
+        <h3>Planned work on 20 December</h3>
+        <p>The databases moved to new machines. Writing was paused for 90 seconds at 03:00.</p>
+      </div>
+
+      <h2>What is next</h2>
+      <ul class="steps">
+        <li>A second network card in every machine, by the end of January</li>
+        <li>Backups can be restored from the customer area</li>
+        <li>The old control panel is switched off on 1 March 2027</li>
+      </ul>
+
+      <h2>Plans and limits</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Small</h3>
+          <p>1 website, 10 GB, daily backup</p>
+        </div>
+        <div class="card">
+          <h3>Medium</h3>
+          <p>5 websites, 50 GB, daily backup</p>
+        </div>
+        <div class="card">
+          <h3>Large</h3>
+          <p>25 websites, 250 GB, hourly backup</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

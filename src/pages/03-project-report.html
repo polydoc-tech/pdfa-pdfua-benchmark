@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Rehabilitation of the Weir Lane footbridge: project report</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <style>
+      /*@font Open Sans 300 400 600 700*/
+      @page {
+        size: A4;
+        margin: 16mm 0 24mm 0;
+
+        @bottom-left {
+          content: "CW-2026-014, version 1.0";
+          font: 10px "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+          color: #6a7282;
+          margin: 6mm 0;
+          border-top: 1px solid #e0e0e0;
+          margin-left: 20mm;
+        }
+
+        @bottom-right {
+          content: "Page " counter(page) " of " counter(pages);
+          font: 10px "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+          color: #6a7282;
+          margin: 6mm 0;
+          border-top: 1px solid #e0e0e0;
+          margin-right: 20mm;
+        }
+      }
+      @media screen {
+        html {
+          padding: 24px 16px;
+        }
+        body {
+          max-width: 210mm;
+          margin: 0 auto !important;
+        }
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      /* The side margins are padding and not page margins, so that the band can reach the edge. */
+      body {
+        margin: 0;
+        padding: 0 20mm;
+        color: #1e2939;
+        font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      /* Letterhead */
+      .letterhead {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        color: #000;
+      }
+      .issuer {
+        display: flex;
+        align-items: center;
+      }
+      .logo {
+        width: 100px;
+        height: 100px;
+        margin-right: 16px;
+      }
+      .name {
+        font-family:
+          "Open Sans Condensed", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 30px;
+        line-height: 1.2;
+      }
+      .unit {
+        font-size: 12px;
+      }
+      .document {
+        text-align: right;
+      }
+      .kind {
+        margin: 0 0 12px;
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 1.2;
+      }
+      .details {
+        margin-left: auto;
+        border-collapse: collapse;
+        font-size: 12px;
+        line-height: 1.35;
+      }
+      .details th,
+      .details td {
+        padding: 1px 0;
+        text-align: right;
+        vertical-align: top;
+        font-weight: normal;
+      }
+      .details th {
+        padding-right: 16px;
+        color: #6a7282;
+      }
+
+      /* The band starts at the left edge of the page. */
+      .band {
+        display: flex;
+        align-items: stretch;
+        margin: 32px 0 24px -20mm;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+      .band h1,
+      .band p {
+        margin: 0;
+        padding: 14px 28px;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.35;
+        print-color-adjust: exact;
+      }
+      .band h1 {
+        padding-left: 20mm;
+        background-color: #f3f4f6;
+        color: #000;
+      }
+      .band p {
+        border-radius: 0 999px 999px 0;
+        background-color: #d10000;
+        color: #fff;
+      }
+      .facts {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+        line-height: 1.4;
+      }
+      .facts th,
+      .facts td {
+        padding: 5px 0;
+        border-bottom: 1px solid #e0e0e0;
+        text-align: left;
+        vertical-align: top;
+        font-weight: normal;
+      }
+      .facts th {
+        width: 40mm;
+        color: #6a7282;
+      }
+
+      /* Text */
+      p {
+        margin: 0 0 9px;
+        orphans: 3;
+        widows: 3;
+      }
+      .note {
+        margin-top: 14px;
+        font-size: 12px;
+        color: #6a7282;
+      }
+      h2 {
+        margin: 26px 0 6px;
+        font-size: 17px;
+        font-weight: 600;
+        line-height: 1.35;
+        color: #d10000;
+        break-after: avoid;
+      }
+      h3 {
+        margin: 16px 0 4px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #000;
+        break-after: avoid;
+      }
+      ul {
+        margin: 0 0 9px;
+        padding-left: 18px;
+      }
+
+      /* Tables */
+      .grid {
+        width: 100%;
+        margin: 10px 0 18px;
+        border-collapse: collapse;
+        font-size: 12px;
+        line-height: 1.4;
+        font-variant-numeric: tabular-nums;
+      }
+      .grid caption {
+        padding-bottom: 6px;
+        text-align: left;
+        color: #6a7282;
+      }
+      .grid th,
+      .grid td {
+        padding: 7px 9px;
+        border-bottom: 1px solid #e0e0e0;
+        text-align: left;
+        vertical-align: top;
+        font-weight: normal;
+      }
+      .grid thead th {
+        background-color: #000;
+        color: #fff;
+        font-weight: bold;
+        print-color-adjust: exact;
+      }
+      .grid tfoot th,
+      .grid tfoot td {
+        border-bottom: 0;
+        background-color: #f3f4f6;
+        font-weight: bold;
+        print-color-adjust: exact;
+      }
+      .grid tr {
+        break-inside: avoid;
+      }
+      .grid {
+        break-inside: avoid;
+      }
+      .grid .nowrap {
+        white-space: nowrap;
+      }
+      .money th:not(:first-child),
+      .money td {
+        text-align: right;
+      }
+
+      /* Pictures */
+      .picture {
+        margin: 14px 0;
+        break-inside: avoid;
+      }
+      .picture img,
+      .picture svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .legend {
+        margin-top: 6px;
+        font-size: 12px;
+        color: #6a7282;
+      }
+      .chart text {
+        font-size: 11px;
+      }
+      .chart .value {
+        font-weight: 600;
+      }
+      .chart .bar {
+        fill: #e4676b;
+      }
+      .chart .mark {
+        stroke: #000;
+        stroke-width: 2;
+      }
+      .chart .mark-ring {
+        stroke: #fff;
+        stroke-width: 6;
+      }
+      .chart .axis {
+        stroke: #000;
+        stroke-width: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="letterhead">
+      <div class="issuer">
+        <img
+          class="logo"
+          alt="Logo"
+          src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTAwcHgiIGhlaWdodD0iMTAwcHgiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB2ZXJzaW9uPSIxLjEiPgo8ZyBpZD0ic3VyZmFjZTEiPgo8cGF0aCBzdHlsZT0iIHN0cm9rZTpub25lO2ZpbGwtcnVsZTpub256ZXJvO2ZpbGw6cmdiKDgyLjM1Mjk0MiUsMCUsMCUpO2ZpbGwtb3BhY2l0eToxOyIgZD0iTSAyMC42NzE4NzUgNzAuMjAzMTI1IEMgMTEuMDg5ODQ0IDU2LjMyNDIxOSAxMi40NjQ4NDQgMzcuMTY0MDYyIDI0LjgxNjQwNiAyNC44MTY0MDYgQyAzNy4xNjQwNjIgMTIuNDY0ODQ0IDU2LjMyNDIxOSAxMS4wODk4NDQgNzAuMjAzMTI1IDIwLjY3MTg3NSBMIDgwLjQ5NjA5NCAxMC4zODI4MTIgQyA2MC44ODI4MTIgLTQuNzUzOTA2IDMyLjYyMTA5NCAtMy4zNDM3NSAxNC42NDA2MjUgMTQuNjM2NzE5IEMgLTMuMzQzNzUgMzIuNjIxMDk0IC00Ljc1MzkwNiA2MC44ODY3MTkgMTAuMzc4OTA2IDgwLjQ5NjA5NCBaIE0gMjAuNjcxODc1IDcwLjIwMzEyNSAiLz4KPHBhdGggc3R5bGU9IiBzdHJva2U6bm9uZTtmaWxsLXJ1bGU6bm9uemVybztmaWxsOnJnYig4Mi4zNTI5NDIlLDAlLDAlKTtmaWxsLW9wYWNpdHk6MTsiIGQ9Ik0gODkuNjE3MTg4IDE5LjUwMzkwNiBMIDc5LjMyODEyNSAyOS43OTY4NzUgQyA4OC45MTAxNTYgNDMuNjc1NzgxIDg3LjUzNTE1NiA2Mi44MzIwMzEgNzUuMTg3NSA3NS4xODM1OTQgQyA2Mi44MzU5MzggODcuNTMxMjUgNDMuNjc1NzgxIDg4LjkxMDE1NiAyOS43OTY4NzUgNzkuMzI4MTI1IEwgMTkuNTAzOTA2IDg5LjYyMTA5NCBDIDM5LjExNzE4OCAxMDQuNzUzOTA2IDY3LjM4MjgxMiAxMDMuMzQzNzUgODUuMzYzMjgxIDg1LjM1OTM3NSBDIDEwMy4zNDM3NSA2Ny4zNzg5MDYgMTA0Ljc1MzkwNiAzOS4xMTcxODggODkuNjE3MTg4IDE5LjUwMzkwNiBaIE0gODkuNjE3MTg4IDE5LjUwMzkwNiAiLz4KPC9nPgo8L3N2Zz4K"
+        />
+        <div>
+          <div class="name">Acme Engineering</div>
+          <div class="unit">Civil Works</div>
+        </div>
+      </div>
+      <div class="document">
+        <div class="kind">Project Report</div>
+        <table class="details">
+          <tr>
+            <th scope="row">Reference:</th>
+            <td>CW-2026-014</td>
+          </tr>
+          <tr>
+            <th scope="row">Version:</th>
+            <td>1.0</td>
+          </tr>
+          <tr>
+            <th scope="row">Date:</th>
+            <td>27 November 2026</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="band">
+      <h1>Rehabilitation of the Weir Lane footbridge</h1>
+      <p>November 2026</p>
+    </div>
+
+    <table class="facts">
+      
+      <tr>
+        <th scope="row">Structure</th>
+        <td>Footbridge FB-07, built 1961</td>
+      </tr>
+      
+      <tr>
+        <th scope="row">Works period</th>
+        <td>4 May to 16 October 2026</td>
+      </tr>
+      
+      <tr>
+        <th scope="row">Final cost</th>
+        <td>EUR 385,700</td>
+      </tr>
+      
+      <tr>
+        <th scope="row">Records series</th>
+        <td>Structures, project files</td>
+      </tr>
+      
+      <tr>
+        <th scope="row">Retention</th>
+        <td>Life of the structure</td>
+      </tr>
+      
+    </table>
+
+    
+    <p class="note">Sample document. The company, the bridge and all figures are made up.</p>
+    
+
+    <h2>1. Summary</h2>
+    
+    <p>The Weir Lane footbridge carries a walking and cycling route over the mill stream. An inspection in 2024 found corrosion in the bottom chord, two seized bearings and a deck that had become slippery. The bridge was repaired between May and October 2026 and reopened on 17 October 2026.</p>
+    
+    <p>The work cost EUR 385,700 against a budget of EUR 370,000. The difference of EUR 15,700 came from the contingency of EUR 37,000. Every acceptance test passed. The next principal inspection is due in 2032.</p>
+    
+    
+    
+    <div class="picture">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2ODAgMTkwIiBmb250LWZhbWlseT0iJ09wZW4gU2FucycsICdIZWx2ZXRpY2EgTmV1ZScsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPjxwYXRoIGQ9Ik0wIDEwNEgxMTJWMTMyTDE1NiAxNjhINTI0TDU2OCAxMzJWMTA0SDY4MFYxOTBIMFoiIGZpbGw9IiNmM2Y0ZjYiLz48cGF0aCBkPSJNMTI5IDE0Nkg1NTFMNTI0IDE2OEgxNTZaIiBmaWxsPSIjNWI3Yzk5IiBmaWxsLW9wYWNpdHk9IjAuMzUiLz48cGF0aCBkPSJNMTI5IDE0Nkg1NTEiIHN0cm9rZT0iIzViN2M5OSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNOTIgMTA0aDIwdjQ0SDkyek01NjggMTA0aDIwdjQ0aC0yMHoiIGZpbGw9IiM5OWExYWYiLz48cGF0aCBkPSJNMTAwIDk4IEwxNDAgNTggTDE4MCA5OCBMMjIwIDU4IEwyNjAgOTggTDMwMCA1OCBMMzQwIDk4IEwzODAgNTggTDQyMCA5OCBMNDYwIDU4IEw1MDAgOTggTDU0MCA1OCBMNTgwIDk4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkMTAwMDAiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE0MCA1OEg1NDAiIHN0cm9rZT0iI2QxMDAwMCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTk0IDk4SDU4NiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNMTAwIDI0VjQ0TTU4MCAyNFY0NE0xMDAgMzRINTgwIiBzdHJva2U9IiM2YTcyODIiIHN0cm9rZS13aWR0aD0iMSIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjMxMiIgeT0iMjQiIHdpZHRoPSI1NiIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjM0MCIgeT0iMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI2LjQgbTwvdGV4dD48ZyBmaWxsPSIjMDAwIj48Y2lyY2xlIGN4PSIyNjAiIGN5PSIxMTgiIHI9IjkiLz48Y2lyY2xlIGN4PSIxMjQiIGN5PSIxMTgiIHI9IjkiLz48Y2lyY2xlIGN4PSI0MjAiIGN5PSI3OCIgcj0iOSIvPjxjaXJjbGUgY3g9IjYxMCIgY3k9IjEzMiIgcj0iOSIvPjwvZz48ZyB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBzdHlsZT0iZmlsbDojZmZmO2ZvbnQtd2VpZ2h0OmJvbGQiPjx0ZXh0IHg9IjI2MCIgeT0iMTIyIiBzdHlsZT0iZmlsbDojZmZmIj4xPC90ZXh0Pjx0ZXh0IHg9IjEyNCIgeT0iMTIyIiBzdHlsZT0iZmlsbDojZmZmIj4yPC90ZXh0Pjx0ZXh0IHg9IjQyMCIgeT0iODIiIHN0eWxlPSJmaWxsOiNmZmYiPjM8L3RleHQ+PHRleHQgeD0iNjEwIiB5PSIxMzYiIHN0eWxlPSJmaWxsOiNmZmYiPjQ8L3RleHQ+PC9nPjx0ZXh0IHg9IjM0MCIgeT0iMTYxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaWxsIHN0cmVhbTwvdGV4dD48dGV4dCB4PSI0NiIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldlc3Q8L3RleHQ+PHRleHQgeD0iNjM0IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RWFzdDwvdGV4dD48L3N2Zz4=" alt="Side view of the footbridge. A steel truss spans 26.4 metres between two abutments above the mill stream. Markers show the four repair areas: 1 bottom chord, 2 bearings, 3 deck, 4 east abutment." />
+      <p class="legend">Figure 1. Side view, looking upstream. 1: bottom chord. 2: bearings, at both ends. 3: deck. 4: east abutment. Not to scale.</p>
+    </div>
+    
+
+    <h2>2. Condition before the work</h2>
+    <p>The principal inspection of September 2024 recorded these defects:</p>
+    <ul>
+      
+      <li>Loss of up to 2.1 mm of steel in the bottom chord, in three of the twelve panels.</li>
+      
+      <li>Two of four bearings seized, so the bridge could not expand in summer.</li>
+      
+      <li>Coating broken down over about 40 percent of the steel surface.</li>
+      
+      <li>Timber deck worn smooth, with a slip resistance value of 24 when wet.</li>
+      
+      <li>Blocked drainage behind the east abutment, with water seeping through the joint.</li>
+      
+    </ul>
+
+    <h2>3. Work carried out</h2>
+    <table class="grid">
+      <caption>Table 1. Work packages and dates</caption>
+      <thead>
+        <tr>
+          <th scope="col">Work package</th>
+          <th scope="col">What was done</th>
+          <th scope="col">Dates</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <th scope="row">Site set-up</th>
+          <td>Enclosed scaffold over the full span, signed diversion for walkers and cyclists</td>
+          <td class="nowrap">4 to 22 May</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Blasting and coating</th>
+          <td>Old coating removed inside the enclosure, three new coats applied</td>
+          <td class="nowrap">25 May to 17 July</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Steel repairs</th>
+          <td>Bottom chord plated in five panels, 24 welds</td>
+          <td class="nowrap">15 June to 10 July</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Bearings and joint</th>
+          <td>All four bearings and the east expansion joint replaced</td>
+          <td class="nowrap">20 July to 7 August</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">New deck</th>
+          <td>Timber replaced with 48 gritted composite panels</td>
+          <td class="nowrap">10 August to 18 September</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Abutments</th>
+          <td>Drain cleared and extended by 14 m, 9 m&sup2; of masonry repointed</td>
+          <td class="nowrap">31 August to 2 October</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Tests and handover</th>
+          <td>Load test, final inspection, site cleared</td>
+          <td class="nowrap">5 to 16 October</td>
+        </tr>
+        
+      </tbody>
+    </table>
+    
+    <h3>Changes from the design</h3>
+    <p>Blasting showed corrosion in two more panels than the inspection had found. The design engineer approved plating five panels instead of three on 11 June 2026 (change note CN-02). The drain was extended by 14 m, because the old outlet lay below the summer water level (change note CN-03). No other change affected the structure.</p>
+    
+
+    <h2>4. Cost</h2>
+    
+    
+    
+    
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+      
+      
+      
+    
+    <div class="picture">
+      <svg
+        class="chart"
+        viewBox="0,0,680,202"
+        role="img"
+        aria-label="Bar chart of the final cost of each work package, with a marker for its budget. Table 2 lists every value."
+      >
+        
+        
+        
+        
+        
+        
+        <text x="204" y="21" text-anchor="end">Site set-up and scaffold</text>
+        <path class="bar" d="M214,8H373.1a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H214z" />
+        <path class="mark-ring" d="M364.4,5v24" />
+        <path class="mark" d="M364.4,5v24" />
+        <text class="value amount" x="386.1" y="21">41200</text>
+        
+        
+        
+        
+        
+        
+        <text x="204" y="49" text-anchor="end">Blasting and corrosion protection</text>
+        <path class="bar" d="M214,36H580.1a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H214z" />
+        <path class="mark-ring" d="M594,33v24" />
+        <path class="mark" d="M594,33v24" />
+        <text class="value amount" x="603" y="49">93500</text>
+        
+        
+        
+        
+        
+        
+        <text x="204" y="77" text-anchor="end">Steel repairs</text>
+        <path class="bar" d="M214,64H480.8a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H214z" />
+        <path class="mark-ring" d="M427.8,61v24" />
+        <path class="mark" d="M427.8,61v24" />
+        <text class="value amount" x="493.8" y="77">68400</text>
+        
+        
+        
+        
+        
+        
+        <text x="204" y="105" text-anchor="end">New deck</text>
+        <path class="bar" d="M214,92H526.3a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H214z" />
+        <path class="mark-ring" d="M538.6,89v24" />
+        <path class="mark" d="M538.6,89v24" />
+        <text class="value amount" x="547.6" y="105">79900</text>
+        
+        
+        
+        
+        
+        
+        <text x="204" y="133" text-anchor="end">Bearings and expansion joint</text>
+        <path class="bar" d="M214,120H331.1a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H214z" />
+        <path class="mark-ring" d="M336.7,117v24" />
+        <path class="mark" d="M336.7,117v24" />
+        <text class="value amount" x="345.7" y="133">30600</text>
+        
+        
+        
+        
+        
+        
+        <text x="204" y="161" text-anchor="end">Abutments and drainage</text>
+        <path class="bar" d="M214,148H397.2a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H214z" />
+        <path class="mark-ring" d="M388.2,145v24" />
+        <path class="mark" d="M388.2,145v24" />
+        <text class="value amount" x="410.2" y="161">47300</text>
+        
+        
+        
+        
+        
+        
+        <text x="204" y="189" text-anchor="end">Supervision and testing</text>
+        <path class="bar" d="M214,176H308.2a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H214z" />
+        <path class="mark-ring" d="M313,173v24" />
+        <path class="mark" d="M313,173v24" />
+        <text class="value amount" x="322" y="189">24800</text>
+        
+        <path class="axis" d="M214 2V200" />
+      </svg>
+      <p class="legend">Figure 2. Final cost of each work package in&nbsp;EUR&nbsp;(bar), and its budget (upright line).</p>
+    </div>
+    <table class="grid money">
+      <caption>Table 2. Budget and final cost in&nbsp;EUR, without VAT</caption>
+      <thead>
+        <tr>
+          <th scope="col">Work package</th>
+          <th scope="col">Budget</th>
+          <th scope="col">Final cost</th>
+          <th scope="col">Difference</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        
+        <tr>
+          <th scope="row">Site set-up and scaffold</th>
+          <td class="amount">38000</td>
+          <td class="amount">41200</td>
+          <td class="amount signed">3200</td>
+        </tr>
+        
+        
+        <tr>
+          <th scope="row">Blasting and corrosion protection</th>
+          <td class="amount">96000</td>
+          <td class="amount">93500</td>
+          <td class="amount signed">-2500</td>
+        </tr>
+        
+        
+        <tr>
+          <th scope="row">Steel repairs</th>
+          <td class="amount">54000</td>
+          <td class="amount">68400</td>
+          <td class="amount signed">14400</td>
+        </tr>
+        
+        
+        <tr>
+          <th scope="row">New deck</th>
+          <td class="amount">82000</td>
+          <td class="amount">79900</td>
+          <td class="amount signed">-2100</td>
+        </tr>
+        
+        
+        <tr>
+          <th scope="row">Bearings and expansion joint</th>
+          <td class="amount">31000</td>
+          <td class="amount">30600</td>
+          <td class="amount signed">-400</td>
+        </tr>
+        
+        
+        <tr>
+          <th scope="row">Abutments and drainage</th>
+          <td class="amount">44000</td>
+          <td class="amount">47300</td>
+          <td class="amount signed">3300</td>
+        </tr>
+        
+        
+        <tr>
+          <th scope="row">Supervision and testing</th>
+          <td class="amount">25000</td>
+          <td class="amount">24800</td>
+          <td class="amount signed">-200</td>
+        </tr>
+        
+      </tbody>
+      <tfoot>
+        
+        <tr>
+          <th scope="row">Total</th>
+          <td class="amount">370000</td>
+          <td class="amount">385700</td>
+          <td class="amount signed">15700</td>
+        </tr>
+      </tfoot>
+    </table>
+    
+    <p>The two extra panels account for the difference in steel repairs. The longer drain accounts for the difference in the abutments. The scaffold stayed up nine days longer than planned.</p>
+    
+
+    <h2>5. Tests and acceptance</h2>
+    <table class="grid">
+      <caption>Table 3. Acceptance tests and results</caption>
+      <thead>
+        <tr>
+          <th scope="col">Test</th>
+          <th scope="col">Required by the contract</th>
+          <th scope="col">Result</th>
+          <th scope="col">Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <th scope="row">Coating thickness, mean of 60 readings</th>
+          <td>At least 280 &micro;m</td>
+          <td>312 &micro;m, passed</td>
+          <td class="nowrap">16 July</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Coating adhesion, lowest of 6</th>
+          <td>At least 5.0 MPa</td>
+          <td>7.8 MPa, passed</td>
+          <td class="nowrap">17 July</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Weld inspection, magnetic particle</th>
+          <td>No cracks in 24 welds</td>
+          <td>None found, passed</td>
+          <td class="nowrap">10 July</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Slip resistance of the deck, wet</th>
+          <td>At least 36</td>
+          <td>52, passed</td>
+          <td class="nowrap">18 September</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">Load test, deflection at mid-span</th>
+          <td>At most 14.0 mm</td>
+          <td>11.2 mm, passed</td>
+          <td class="nowrap">7 October</td>
+        </tr>
+        
+      </tbody>
+    </table>
+    <p>The final inspection on 14 October 2026 recorded four minor defects. The contractor corrected all four by 16 October. The defects liability period ends on 16 October 2028.</p>
+
+    <h2>6. Maintenance</h2>
+    <ul>
+      
+      <li>Clear the abutment drains every autumn.</li>
+      
+      <li>Wash the deck and the bottom chord every spring, to remove de-icing salt.</li>
+      
+      <li>Check the bearings and the expansion joint every two years.</li>
+      
+      <li>Expect the first maintenance coat after about 15 years.</li>
+      
+    </ul>
+
+    <h2>7. Records filed with this report</h2>
+    <table class="grid">
+      <caption>Table 4. Documents in the project file</caption>
+      <thead>
+        <tr>
+          <th scope="col">Reference</th>
+          <th scope="col">Document</th>
+          <th scope="col">Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <th scope="row">CW-2026-014-01</th>
+          <td>Principal inspection report</td>
+          <td class="nowrap">18 September 2024</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">CW-2026-014-02</th>
+          <td>As-built drawings, 12 sheets</td>
+          <td class="nowrap">30 October 2026</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">CW-2026-014-03</th>
+          <td>Change notes CN-01 to CN-03</td>
+          <td class="nowrap">7 August 2026</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">CW-2026-014-04</th>
+          <td>Test certificates</td>
+          <td class="nowrap">9 October 2026</td>
+        </tr>
+        
+        <tr>
+          <th scope="row">CW-2026-014-05</th>
+          <td>Final account</td>
+          <td class="nowrap">20 November 2026</td>
+        </tr>
+        
+      </tbody>
+    </table>
+    <p>Approved for filing by the head of Civil Works on 27 November 2026.</p>
+    <script>
+      const cells = [...document.querySelectorAll(".amount")].filter(
+        (cell) => cell.textContent.trim() && !isNaN(cell.textContent)
+      );
+      const whole = cells.every((cell) => Number.isInteger(Number(cell.textContent)));
+      const digits = whole ? 0 : 2;
+      const format = new Intl.NumberFormat("en", {
+        minimumFractionDigits: digits,
+        maximumFractionDigits: digits,
+      });
+      for (const cell of cells) {
+        const value = Number(Number(cell.textContent).toFixed(digits));
+        const plus = cell.classList.contains("signed") && value > 0 ? "+" : "";
+        cell.textContent = (value < 0 ? "−" : plus) + format.format(Math.abs(value));
+      }
+    </script>
+  </body>
+</html>
