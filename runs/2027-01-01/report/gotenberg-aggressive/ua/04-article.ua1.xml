@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+  <buildInformation>
+    <releaseDetails id="core" version="1.30.4" buildDate="2026-11-09T13:08:00Z"></releaseDetails>
+    <releaseDetails id="validation-model" version="1.30.4" buildDate="2026-11-09T13:11:00Z"></releaseDetails>
+    <releaseDetails id="apps" version="1.30.4" buildDate="2026-11-09T13:40:00Z"></releaseDetails>
+  </buildInformation>
+  <jobs>
+    <job>
+      <item size="70345">
+        <name>/run/pdf/gotenberg-aggressive/ua/04-article.pdf</name>
+      </item>
+      <validationReport jobEndStatus="normal" profileName="PDF/UA-1 validation profile" statement="PDF file is not compliant with Validation Profile requirements." isCompliant="false">
+        <details passedRules="105" failedRules="1" passedChecks="10881" failedChecks="16">
+          <rule specification="ISO 14289-1:2014" clause="7.1" testNumber="5" status="failed" failedChecks="16" tags="structure">
+            <description>All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type</description>
+            <object>SENonStandard</object>
+            <test>isNotMappedToStandardType == false</test>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[4](73 0 obj SEP P)/K[1](75 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[4](73 0 obj SEP P)/K[3](78 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[4](73 0 obj SEP P)/K[5](81 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[5](84 0 obj SEP P)/K[5](93 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[5](84 0 obj SEP P)/K[5](93 0 obj SENonStandard Strong)/K[0](94 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[8](101 0 obj SEL L)/K[0](102 0 obj SELI LI)/K[1](104 0 obj SELBody LBody)/K[0](105 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[8](101 0 obj SEL L)/K[0](102 0 obj SELI LI)/K[1](104 0 obj SELBody LBody)/K[2](108 0 obj SEL L)/K[1](115 0 obj SELI LI)/K[1](117 0 obj SELBody LBody)/K[1](119 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[8](101 0 obj SEL L)/K[0](102 0 obj SELI LI)/K[1](104 0 obj SELBody LBody)/K[2](108 0 obj SEL L)/K[1](115 0 obj SELI LI)/K[1](117 0 obj SELBody LBody)/K[3](122 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[8](101 0 obj SEL L)/K[1](124 0 obj SELI LI)/K[1](126 0 obj SELBody LBody)/K[0](127 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[8](101 0 obj SEL L)/K[2](130 0 obj SELI LI)/K[1](132 0 obj SELBody LBody)/K[0](133 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[12](148 0 obj SEP P)/K[1](150 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[15](158 0 obj SEL L)/K[1](163 0 obj SELI LI)/K[1](165 0 obj SELBody LBody)/K[1](167 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[17](181 0 obj SEL L)/K[0](182 0 obj SELI LI)/K[1](184 0 obj SELBody LBody)/K[0](185 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[17](181 0 obj SEL L)/K[1](188 0 obj SELI LI)/K[1](190 0 obj SELBody LBody)/K[1](192 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[17](181 0 obj SEL L)/K[3](199 0 obj SELI LI)/K[1](201 0 obj SELBody LBody)/K[1](203 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](42 0 obj PDStructTreeRoot)/K[0](43 0 obj SEDocument Document)/K[0](44 0 obj SEArt Art)/K[19](208 0 obj SENonStruct NonStruct)/K[1](211 0 obj SEP P)/K[1](213 0 obj SENonStandard Em)</context>
+              <errorMessage>Non-standard structure type Em is not mapped to a standard type</errorMessage>
+            </check>
+          </rule>
+        </details>
+      </validationReport>
+      <duration start="1798763395206" finish="1798763397430">00:00:02.224</duration>
+    </job>
+  </jobs>
+  <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
+    <validationReports compliant="0" nonCompliant="1" failedJobs="0">1</validationReports>
+    <featureReports failedJobs="0">0</featureReports>
+    <repairReports failedJobs="0">0</repairReports>
+    <duration start="1798763395017" finish="1798763397459">00:00:02.442</duration>
+  </batchSummary>
+</report>

@@ -23,7 +23,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PAGES = sorted((ROOT / "pages").glob("*.html"))
 
-PUPPETEER = "ghcr.io/puppeteer/puppeteer:26.3.0"
+PUPPETEER = (
+    "ghcr.io/puppeteer/puppeteer:26.3.0"
+    "@sha256:a17db30d6972c4bfb849c04a6be562f0695cf8d907fe4e5e848bc768236020a4"
+)
 GOTENBERG = (
     "gotenberg/gotenberg:9.19.1-chromium"
     "@sha256:51b0f3c0a1da684c9f1ab4ef7b7255a05e219c3d21cef939cd5871dc6ccc0d36"
@@ -45,11 +48,16 @@ POLYDOC_OPTIONS = {
     "a": {"pdfa": {"level": "2b"}},
     "both": {"pdfua": {}, "pdfa": {"level": "2b"}},
 }
-RUN_TOOLS = ["puppeteer", "gotenberg", "gotenberg-aggressive", "weasyprint", "polydoc"]
+SHOWCASE = 3  # the first pages are PolyDoc's own examples
+RUN_TOOLS = ["puppeteer", "gotenberg", "gotenberg-aggressive", "gotenberg-guessed-tags", "weasyprint", "polydoc"]
+TAG_KINDS = ["headings", "alts", "TH", "LI", "Link", "Table"]
 
 
 def docker(*args, **kwargs):
-    return subprocess.run(["docker", *args], check=True, text=True, capture_output=True, **kwargs).stdout
+    done = subprocess.run(["docker", *args], text=True, capture_output=True, **kwargs)
+    if done.returncode:
+        sys.exit(f"docker {args[0]}: exit {done.returncode}\n{done.stderr[-2000:]}")
+    return done.stdout
 
 
 def post(url, body, content_type, token=None):
@@ -74,8 +82,10 @@ def page_facts(page):
 def run_puppeteer(out):
     (out / "pdf/puppeteer").mkdir(parents=True)
     (out / "text").mkdir()
+    (out / "structure").mkdir()
     docker(
         "run", "--rm", "--init", "-u", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp",
+        "-e", "PUPPETEER_CACHE_DIR=/home/pptruser/.cache/puppeteer",
         "-v", f"{ROOT / 'pages'}:/pages:ro", "-v", f"{out}:/out",
         "-v", f"{ROOT / 'scripts/puppeteer.cjs'}:/home/pptruser/run.cjs:ro",
         "-w", "/home/pptruser", PUPPETEER, "node", "run.cjs",
@@ -86,26 +96,32 @@ def run_weasyprint(out):
     for target, variant in WEASYPRINT_VARIANTS.items():
         folder = out / "pdf/weasyprint" / target
         folder.mkdir(parents=True)
+        # "If your document includes images, you must set the image-rendering:
+        # crisp-edges property", says the PDF/A section of
+        # https://doc.courtbouillon.org/weasyprint/stable/common_use_cases.html
+        style = "-s /tool/pdfa.css " if target == "a" else ""
         log = docker(
             "run", "--rm", "-u", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp",
-            "-v", f"{ROOT / 'pages'}:/pages:ro", "-v", f"{folder}:/out", WEASYPRINT, "sh", "-c",
+            "-v", f"{ROOT / 'pages'}:/pages:ro", "-v", f"{folder}:/out",
+            "-v", f"{ROOT / 'tools/weasyprint'}:/tool:ro", WEASYPRINT, "sh", "-c",
             'for page in /pages/*.html; do echo "$page"; '
-            f'weasyprint --pdf-variant {variant} "$page" "/out/$(basename "$page" .html).pdf" 2>&1; done',
+            f'weasyprint {style}--pdf-variant {variant} "$page" "/out/$(basename "$page" .html).pdf" 2>&1; done',
         )
         # Its warnings quote whole data URIs.
         (folder / "log.txt").write_text("".join(f"{line[:300]}\n" for line in log.splitlines()))
 
 
-def gotenberg(page, target, aggressive):
+def gotenberg(page, target, tool):
     html, title, language = page_facts(page)
     stage = {"op": "remediate", "profile": GOTENBERG_PROFILES[target], "title": title, "language": language}
-    if aggressive:
+    if tool == "gotenberg-aggressive":
         stage["aggressive"] = True
     fields = {
         "paperSize": "A4",
         "preferCssPageSize": "true",
         "printBackground": "true",
-        "nativeTaggedPdf": "true",
+        # Without Chromium's tags, remediate guesses them from the layout.
+        "nativeTaggedPdf": "false" if tool == "gotenberg-guessed-tags" else "true",
         "stages": json.dumps([stage]),
     }
     boundary = uuid.uuid4().hex
@@ -133,7 +149,7 @@ def run_gotenberg(out, jobs, tool):
                 time.sleep(0.5)
         answers = {}
         for page, target in jobs:
-            pdf, headers = gotenberg(page, target, tool == "gotenberg-aggressive")
+            pdf, headers = gotenberg(page, target, tool)
             path = out / "pdf" / tool / target / f"{page.stem}.pdf"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(pdf)
@@ -173,7 +189,7 @@ def verapdf(out, tool):
     # Exit code 1 means that a file failed, so only other codes are errors.
     docker(
         "run", "--rm", "-i", "-u", f"{os.getuid()}:{os.getgid()}", "-v", f"{out}:/run", "--entrypoint", "sh", VERAPDF,
-        "-c", "xargs -P 8 -L 1 sh -c '/opt/verapdf/verapdf --flavour $0 --format xml $1 > $2; [ $? -le 1 ] || exit 255'",
+        "-c", "xargs -P 8 -n 3 sh -c '/opt/verapdf/verapdf --flavour $0 --format xml $1 > $2; [ $? -le 1 ] || exit 255'",
         input="\n".join(jobs) + "\n",
     )
 
@@ -216,8 +232,30 @@ def text_check(out):
     return missing
 
 
+def tag_check(out):
+    """How many headings (with their level), alternative texts, header cells, list items,
+    links and tables of the page have a tag in the PDF."""
+    found = json.loads(docker(
+        "run", "--rm", "-v", f"{out}:/run:ro", "-v", f"{ROOT / 'scripts'}:/scripts:ro", WEASYPRINT,
+        "python", "/scripts/tags.py",
+    ))
+    kept = {}
+    for name, tags in found.items():
+        page = json.loads((out / "structure" / f"{Path(name).stem}.json").read_text("utf-8"))
+        kept[name] = {}
+        for kind in TAG_KINDS:
+            expected, actual = page[kind], tags.get(kind, 0)
+            if isinstance(expected, list):
+                count = (Counter(expected) & Counter(actual)).total()
+                kept[name][kind] = {"page": len(expected), "kept": count, "in_pdf": len(actual)}
+            else:
+                kept[name][kind] = {"page": expected, "kept": min(expected, actual), "in_pdf": actual}
+    return kept
+
+
 def results(out):
     texts = text_check(out)
+    tags = tag_check(out)
     data = {}
     for tool in RUN_TOOLS:
         data[tool] = {}
@@ -232,29 +270,66 @@ def results(out):
                     "passed": all(check["passed"] for check in checks.values()),
                     "checks": checks,
                     "text": texts[f"{folder}/{page.stem}.pdf"],
+                    "tags": tags[f"{folder}/{page.stem}.pdf"],
                 }
     (out / "results.json").write_text(json.dumps(data, indent=1) + "\n")
 
     def cell(entry):
         if entry is None:
-            return "no option"
+            return ""
         rules = [r["rule"] for check in entry["checks"].values() for r in check["failed_rules"]]
         text = "pass" if entry["passed"] else f"fail: {', '.join(rules)}"
         lost = entry["text"]["missing"]
         return text + (f" ({lost} of {entry['text']['characters']} characters missing)" if lost else "")
 
     names = {"ua": "PDF/UA-1", "a": "PDF/A-2b", "both": "PDF/UA-1 and PDF/A-2b in one file"}
-    lines = [f"# Results of {out.name}", "", "Made by `run.py`. A failed cell names the rules that veraPDF reported.", ""]
+    lines = [
+        f"# Results of {out.name}", "",
+        "Made by `run.py`. Files that pass veraPDF, of ten: three showcase pages that PolyDoc had already",
+        "fixed for itself, and seven new ones. A pass says nothing about lost text or tags: see below.", "",
+        "| Tool | " + " | ".join(f"{names[t]}: all | showcase | new" for t in names) + " |",
+        "|---" * (3 * len(names) + 1) + "|",
+    ]
+    for tool in RUN_TOOLS:
+        row = []
+        for target in names:
+            entries = [data[tool][page.stem].get(target) for page in PAGES]
+            # Aggressive runs only where the normal run failed.
+            if tool == "gotenberg-aggressive":
+                entries = [e or data["gotenberg"][p.stem][target] for e, p in zip(entries, PAGES)]
+            if None in entries:
+                row += ["", "", ""]
+                continue
+            passed = [entry["passed"] for entry in entries]
+            row += [f"{sum(part)} of {len(part)}" for part in (passed, passed[:SHOWCASE], passed[SHOWCASE:])]
+        lines.append(f"| {tool} | " + " | ".join(row) + " |")
+    lines += [
+        "", "An empty cell means that the tool has no such option, or that the mode was not run.",
+        "A failed cell below names the rules that veraPDF reported.", "",
+    ]
     for target, name in names.items():
         lines += [f"## {name}", "", "| Page | " + " | ".join(RUN_TOOLS) + " |", "|---" * (len(RUN_TOOLS) + 1) + "|"]
         for page in PAGES:
             cells = []
             for tool in RUN_TOOLS:
                 entry = data[tool][page.stem].get(target)
-                cells.append("" if entry is None and tool == "gotenberg-aggressive" else cell(entry))
+                cells.append(cell(entry))
             lines.append(f"| {page.stem} | " + " | ".join(cells) + " |")
         lines.append("")
-    (out / "results.md").write_text("\n".join(lines))
+    lines += [
+        "## What the PDF/UA-1 files keep of the page's structure", "",
+        "Elements of all ten pages that have the right tag in the PDF. A heading counts when its level is",
+        "right, a picture when its alternative text is there. veraPDF does not check this.", "",
+        "| Tool | headings | alternative texts | header cells | list items | links | tables |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    for tool in RUN_TOOLS:
+        entries = [e.get("ua") or e.get("both") for e in data[tool].values()]
+        if None in entries:
+            continue
+        sums = [[sum(e["tags"][kind][key] for e in entries) for key in ("kept", "page")] for kind in TAG_KINDS]
+        lines.append(f"| {tool} | " + " | ".join(f"{kept} of {total}" for kept, total in sums) + " |")
+    (out / "results.md").write_text("\n".join(lines) + "\n")
     return data
 
 
@@ -285,6 +360,8 @@ def main():
         ]
         run_gotenberg(out, failed, "gotenberg-aggressive")
         verapdf(out, "gotenberg-aggressive")
+        run_gotenberg(out, [(p, t) for p in PAGES for t in ("ua", "both")], "gotenberg-guessed-tags")
+        verapdf(out, "gotenberg-guessed-tags")
     results(out)
     print((out / "results.md").read_text())
 

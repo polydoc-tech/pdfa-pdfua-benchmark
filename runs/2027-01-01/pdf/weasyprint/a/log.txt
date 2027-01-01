@@ -1,0 +1,24 @@
+/pages/01-council-minutes.html
+WARNING: Ignored `print-color-adjust: exact` at 139:9, unknown property.
+WARNING: Ignored `print-color-adjust: exact` at 168:9, unknown property.
+WARNING: Ignored `print-color-adjust: exact` at 175:9, unknown property.
+/pages/02-fee-statement.html
+/pages/03-project-report.html
+WARNING: Ignored `print-color-adjust: exact` at 119:9, unknown property.
+WARNING: Ignored `print-color-adjust: exact` at 207:9, unknown property.
+WARNING: Ignored `print-color-adjust: exact` at 214:9, unknown property.
+WARNING: Ignored `fill: #e4676b` at 253:9, unknown property.
+WARNING: Ignored `stroke: #000` at 256:9, unknown property.
+WARNING: Ignored `stroke-width: 2` at 257:9, unknown property.
+WARNING: Ignored `stroke: #fff` at 260:9, unknown property.
+WARNING: Ignored `stroke-width: 6` at 261:9, unknown property.
+WARNING: Ignored `stroke: #000` at 264:9, unknown property.
+WARNING: Ignored `stroke-width: 1` at 265:9, unknown property.
+/pages/04-article.html
+/pages/05-blog-post.html
+/pages/06-cards.html
+/pages/07-long-table.html
+/pages/08-images.html
+/pages/09-languages.html
+/pages/10-script-chart.html
+WARNING: Ignored `fill: #1e2a2f` at 32:9, unknown property.

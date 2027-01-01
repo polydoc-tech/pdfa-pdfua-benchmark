@@ -1,0 +1,50 @@
+Moving a library catalogue without closing the library
+
+The city library of Northwick moved 412,000 records to a new catalogue in one weekend. This is what the team planned, what went wrong, and what it would do again.
+
+Why move at all
+The plan
+The weekend
+Four lessons
+Why move at all
+
+The old catalogue ran on a server from 2009. It was slow, its search did not find names with accents, and the vendor had announced the end of support for June. A reader who searched for Les Misérables without the accent found nothing.
+
+The team looked at three products. It chose the one that could import records in MARC 21, the format that libraries have used since the 1960s1. The other two asked for a spreadsheet, and nobody wanted to flatten 412,000 records into one.
+
+The plan
+
+The work was split into three parts, each with one person in charge:
+
+Clean up. Merge double records and repair broken dates
+19,300 double records, found by ISBN
+2,150 dates such as 19?? or n.d.
+Rehearse. Run the whole import twice, on a copy
+Switch. Do it on a weekend, with the way back written down
+What was left out
+
+Cover pictures, reading lists and old reservations stayed behind. The team told the readers six weeks before and offered a download of each list.
+
+The weekend
+
+The import started on Friday at 18:00 and was expected to take nine hours. After two hours it had done 4 percent. The cause was an index that was rebuilt after every single record. With the index switched off, the rest took six hours.
+
+We had rehearsed with the index off and never wrote that down. That one line cost us a night.
+
+On Sunday the checks ran:
+
+the number of records, per branch and per language
+500 records picked at random and compared by hand
+the 50 most frequent searches, before and after
+one loan and one return at every desk, with a test card
+Four lessons
+Write the rehearsal down, also the parts that seem obvious.
+Clean up before the move. Afterwards nobody has the time.
+Tell the readers early, and say what they will lose.
+Keep the old system readable for a year. The team needed it eleven times.
+
+The library opened on Monday at 9:00, as on any other Monday. The first search was for a cookbook.
+
+Notes
+
+1. MARC stands for machine-readable cataloging. The number 21 was added in 1999. Back to the text

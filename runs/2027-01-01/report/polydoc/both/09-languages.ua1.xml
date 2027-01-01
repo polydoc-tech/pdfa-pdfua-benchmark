@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+  <buildInformation>
+    <releaseDetails id="core" version="1.30.4" buildDate="2026-11-09T13:08:00Z"></releaseDetails>
+    <releaseDetails id="validation-model" version="1.30.4" buildDate="2026-11-09T13:11:00Z"></releaseDetails>
+    <releaseDetails id="apps" version="1.30.4" buildDate="2026-11-09T13:40:00Z"></releaseDetails>
+  </buildInformation>
+  <jobs>
+    <job>
+      <item size="853317">
+        <name>/run/pdf/polydoc/both/09-languages.pdf</name>
+      </item>
+      <validationReport jobEndStatus="normal" profileName="PDF/UA-1 validation profile" statement="PDF file is not compliant with Validation Profile requirements." isCompliant="false">
+        <details passedRules="102" failedRules="4" passedChecks="5766" failedChecks="96">
+          <rule specification="ISO 14289-1:2014" clause="7.21.7" testNumber="2" status="failed" failedChecks="93" tags="font">
+            <description>The Unicode values specified in the ToUnicode CMap shall all be greater than zero (0), but not equal to either U+FEFF or U+FFFE</description>
+            <object>Glyph</object>
+            <test>toUnicode == null || (toUnicode.indexOf("\u0000") == -1 &amp;&amp; toUnicode.indexOf("\uFFFE") == -1 &amp;&amp; toUnicode.indexOf("\uFEFF") == -1)</test>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[747]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 246 0 795273218 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[753]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 267 0 145455292 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[755]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 14 0 145455292 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[759]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 266 0 1520491508 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[761]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 15 0 1520491508 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[781]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 266 0 1215029765 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[783]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 15 0 1215029765 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[808]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1962398162 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[844]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 9 0 766696861 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[862]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 829737737 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[888]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 318794136 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[904]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 2100771791 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[906]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 2100771791 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[918]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 268599241 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[920]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 268599241 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[926]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1420810053 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[940]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 201392112 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[942]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 201392112 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[946]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 641664202 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[948]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 641664202 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[962]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1366722422 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[964]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 1366722422 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[972]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 12139181 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[986]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 792488644 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[992]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 780843029 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[994]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 780843029 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1002]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 220165304 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1028]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 246 0 973604791 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1062]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 266 0 1418315639 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1064]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 15 0 1418315639 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1081]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1660451908 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1083]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 1660451908 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1087]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 1224064486 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1089]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 1224064486 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1105]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 1886567481 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1115]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 749100260 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1117]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 15 0 749100260 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1123]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 846274760 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1133]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1460126155 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1141]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 9 0 727497138 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1151]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 248483913 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1161]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 695248316 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1163]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 695248316 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1201]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1928312257 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1209]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 7 0 1834031967 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1219]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1092619788 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1229]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1337835760 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1231]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 1337835760 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1239]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1807911555 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1241]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 1807911555 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1245]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 843867341 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1247]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 843867341 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1261]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 277 0 616443292 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1271]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 183259297 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1277]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 626393072 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1293]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 302987494 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1315]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 389779746 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1325]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1984328477 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1327]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 1984328477 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1335]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 991671211 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1337]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 991671211 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1341]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 94682872 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1343]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 94682872 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1363]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1658487789 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1365]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 1658487789 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1375]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 936906727 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1385]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 238874235 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1387]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 238874235 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1420]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 277 0 1911138454 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1458]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1027200 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1460]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 1027200 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1476]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 347808407 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1478]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 347808407 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1482]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1773008684 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1484]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 1773008684 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1496]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 437630857 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1502]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1475842502 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1504]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 1475842502 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1510]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1365575811 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1520]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 1540476618 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1542]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1500379239 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1636]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 246 0 405252209 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1638]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 46 0 405252209 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2065]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1389432760 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2067]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 1389432760 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2071]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1103132232 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2073]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 1103132232 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2116]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 968957548 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2118]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 968957548 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2122]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 843959601 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2124]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 843959601 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2166]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1128266449 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[2172]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 533173186 0 true)</context>
+              <errorMessage>The glyph has Unicode value 0, U+FEFF or U+FFFE, which is invalid by Unicode standard</errorMessage>
+            </check>
+          </rule>
+          <rule specification="ISO 14289-1:2014" clause="7.21.8" testNumber="1" status="failed" failedChecks="1" tags="font">
+            <description>A PDF/UA compliant document shall not contain a reference to the .notdef glyph from any of the text showing operators, regardless of text rendering mode, in any content stream</description>
+            <object>Glyph</object>
+            <test>name != ".notdef"</test>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1660]/usedGlyphs[0](null null 19 0 1428726828 0 true)</context>
+              <errorMessage>The document contains a reference to the .notdef glyph</errorMessage>
+            </check>
+          </rule>
+          <rule specification="ISO 14289-1:2014" clause="7.21.5" testNumber="1" status="failed" failedChecks="1" tags="font">
+            <description>For every font embedded in a conforming file and used for rendering, the glyph width information in the font dictionary and in the embedded font program shall be consistent</description>
+            <object>Glyph</object>
+            <test>renderingMode == 3 || widthFromFontProgram == null || widthFromDictionary == null || Math.abs(widthFromFontProgram - widthFromDictionary) &lt;= 1</test>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1660]/usedGlyphs[0](null null 19 0 1428726828 0 true)</context>
+              <errorMessage>Glyph width 600.09765625 in the embedded font program is not consistent with the Widths entry of the font dictionary (value 0)</errorMessage>
+            </check>
+          </rule>
+          <rule specification="ISO 14289-1:2014" clause="7.21.4.1" testNumber="2" status="failed" failedChecks="1" tags="font">
+            <description>Embedded fonts shall define all glyphs referenced for rendering within the conforming file. A font referenced solely in text rendering mode 3 is not rendered and is thus exempt from the requirements that impact the visual representation of the glyphs of a font. In all cases for TrueType fonts that are to be rendered, character codes shall be able to be mapped to glyphs according to ISO 32000-1:2008, 9.6.6.4 without the use of a non-standard mapping chosen by the conforming processor</description>
+            <object>Glyph</object>
+            <test>renderingMode == 3 || isGlyphPresent == null || isGlyphPresent == true</test>
+            <check status="failed">
+              <context>root/document[0]/pages[0](26 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[1660]/usedGlyphs[0](null null 19 0 1428726828 0 true)</context>
+              <errorMessage>Not all glyphs referenced for rendering are present in the embedded font program</errorMessage>
+            </check>
+          </rule>
+        </details>
+      </validationReport>
+      <duration start="1798763377307" finish="1798763379127">00:00:01.820</duration>
+    </job>
+  </jobs>
+  <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
+    <validationReports compliant="0" nonCompliant="1" failedJobs="0">1</validationReports>
+    <featureReports failedJobs="0">0</featureReports>
+    <repairReports failedJobs="0">0</repairReports>
+    <duration start="1798763377228" finish="1798763379221">00:00:01.993</duration>
+  </batchSummary>
+</report>

@@ -1,0 +1,62 @@
+Statement of Fees
+
+Acme Bank
+
+1 Example Quay, Weirby
+Telephone 000 000 0000, help@bank.example
+
+Sample Customer
+
+14 Church Street, Weirby
+
+Account	Everyday Account
+Account identification	Account number 0000 1234, sort code 00-00-00
+Period	From 1 January 2025 to 31 December 2025
+Date	12 January 2026
+This document provides you with an overview of all the fees for services linked to your payment account during the period shown above.
+It also informs you about any interest you may have paid or earned during this time.
+Information on individual transactions and account balance can be found on your account statements.
+Summary of fees and interest
+Total fees paid (total package of services fees and total fees paid)	EUR 124.50
+Total interest paid	EUR 4.38
+Total interest earned	EUR 1.85
+Detailed statement of fees paid on the account
+Service	Fee
+Service	Number of times the service was used	Unit fee	Number of times the fee was charged	Total
+General account services
+Maintaining the account	12	EUR 4.00	12	EUR 48.00
+Payments (excluding cards)
+Credit transfer
+Ordered in a branch
+	3	EUR 2.50	3	EUR 7.50
+Standing order
+Set-up
+	2	EUR 3.00	2	EUR 6.00
+Cards and cash
+Providing a debit card	1	EUR 12.00	1	EUR 12.00
+Cash withdrawal
+At another bank's machine
+	18	EUR 0.50	18	EUR 9.00
+Cash withdrawal
+In another currency
+	4	EUR 3.50	4	EUR 14.00
+Overdrafts and related services
+Overdraft
+Yearly renewal
+	1	EUR 20.00	1	EUR 20.00
+Other services
+Copy of a statement by post	2	EUR 4.00	2	EUR 8.00
+Total fees paid	EUR 124.50
+Detail of interest paid on the account
+ 	Interest rate	Interest
+Overdraft
+1 January to 30 June 2025
+	9.50%	EUR 3.12
+Overdraft
+1 July to 31 December 2025
+	8.75%	EUR 1.26
+Total interest paid	EUR 4.38
+Detail of interest earned on the account
+ 	Interest rate	Interest
+Everyday Account	0.10%	EUR 1.85
+Total interest earned	EUR 1.85

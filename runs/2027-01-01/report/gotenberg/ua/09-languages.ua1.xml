@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+  <buildInformation>
+    <releaseDetails id="core" version="1.30.4" buildDate="2026-11-09T13:08:00Z"></releaseDetails>
+    <releaseDetails id="validation-model" version="1.30.4" buildDate="2026-11-09T13:11:00Z"></releaseDetails>
+    <releaseDetails id="apps" version="1.30.4" buildDate="2026-11-09T13:40:00Z"></releaseDetails>
+  </buildInformation>
+  <jobs>
+    <job>
+      <item size="109664">
+        <name>/run/pdf/gotenberg/ua/09-languages.pdf</name>
+      </item>
+      <validationReport jobEndStatus="normal" profileName="PDF/UA-1 validation profile" statement="PDF file is not compliant with Validation Profile requirements." isCompliant="false">
+        <details passedRules="104" failedRules="2" passedChecks="5686" failedChecks="102">
+          <rule specification="ISO 14289-1:2014" clause="7.21.7" testNumber="1" status="failed" failedChecks="96" tags="font">
+            <description>The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7</description>
+            <object>Glyph</object>
+            <test>toUnicode != null</test>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[747]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 246 0 1366722422 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[753]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 267 0 1551303995 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[755]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 14 0 1551303995 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[759]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 266 0 649630909 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[761]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 15 0 649630909 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[781]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 266 0 1660451908 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[783]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 15 0 1660451908 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[808]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1381857776 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[844]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 9 0 727497138 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[862]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 889422145 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[888]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1928312257 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[904]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1089680530 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[906]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 1089680530 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[918]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1807911555 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[920]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 1807911555 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[926]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 843867341 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[940]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1540832538 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[942]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 1540832538 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[946]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 183259297 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[948]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 183259297 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[962]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 302987494 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[964]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 302987494 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[972]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1882116496 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[986]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 2081964843 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[992]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1984328477 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[994]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 1984328477 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1002]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 991671211 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1028]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 246 0 1086323658 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1062]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 266 0 238874235 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1064]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 15 0 238874235 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1081]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 112797307 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1083]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 112797307 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1087]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 1082865087 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1089]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 1082865087 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1105]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 1526305386 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1115]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 1027200 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1117]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 15 0 1027200 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1123]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1919125229 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1128]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 8 0 0 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1130]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 62 0 0 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1133]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1688150025 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1141]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 9 0 347808407 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1151]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 127356954 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1161]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1475842502 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1163]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 1475842502 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1201]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1817154869 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1209]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 7 0 1540476618 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1212]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 64 0 0 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1219]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 818093527 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1229]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1500379239 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1231]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 1500379239 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1239]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 605705199 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1241]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 605705199 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1245]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 876823802 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1247]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 876823802 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1261]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 277 0 1894144426 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1271]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 677317086 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1277]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1933129092 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1293]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 405252209 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1315]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1130551263 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1325]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 472234151 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1327]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 472234151 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1335]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1963974958 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1337]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 1963974958 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1341]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 260638966 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1343]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 260638966 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1363]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1677543539 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1365]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 1677543539 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1375]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 1967432164 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1385]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 2035801202 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1387]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 16 0 2035801202 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1420]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 277 0 1790387225 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1458]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1587872480 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1460]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 1587872480 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1476]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 24334184 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1478]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 24334184 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1482]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 2008547236 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1484]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 2008547236 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1496]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 267 0 1076855029 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1502]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1539088279 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1504]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 1539088279 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1510]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 322830747 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1520]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 2108440536 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1542]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 553879264 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1636]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 246 0 834824701 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[1638]/usedGlyphs[0](CAAAAA+NotoSansArabic-Bold CAAAAA+NotoSansArabic-Bold 46 0 834824701 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2065]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 876962272 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2067]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 14 0 876962272 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2071]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 245 0 1725054538 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2073]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 45 0 1725054538 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2116]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 2008159348 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2118]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 13 0 2008159348 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2122]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 1389432760 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2124]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 46 0 1389432760 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2166]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 246 0 2015261478 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/pages[0](4 0 obj PDPage)/contentStream[0](5 0 obj PDSemanticContentStream)/operators[2172]/usedGlyphs[0](DAAAAA+NotoSansArabic-Regular DAAAAA+NotoSansArabic-Regular 266 0 577245010 0 true)</context>
+              <errorMessage>The glyph can not be mapped to Unicode</errorMessage>
+            </check>
+          </rule>
+          <rule specification="ISO 14289-1:2014" clause="7.1" testNumber="5" status="failed" failedChecks="6" tags="structure">
+            <description>All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type</description>
+            <object>SENonStandard</object>
+            <test>isNotMappedToStandardType == false</test>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](51 0 obj PDStructTreeRoot)/K[0](85 0 obj SEDocument Document)/K[2](90 0 obj SENonStruct NonStruct)/K[1](93 0 obj SEP P)/K[1](95 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](51 0 obj PDStructTreeRoot)/K[0](85 0 obj SEDocument Document)/K[2](90 0 obj SENonStruct NonStruct)/K[2](98 0 obj SEL L)/K[2](105 0 obj SELI LI)/K[1](107 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](51 0 obj PDStructTreeRoot)/K[0](85 0 obj SEDocument Document)/K[3](110 0 obj SENonStruct NonStruct)/K[1](113 0 obj SEP P)/K[1](115 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](51 0 obj PDStructTreeRoot)/K[0](85 0 obj SEDocument Document)/K[3](110 0 obj SENonStruct NonStruct)/K[2](118 0 obj SEL L)/K[2](125 0 obj SELI LI)/K[1](127 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](51 0 obj PDStructTreeRoot)/K[0](85 0 obj SEDocument Document)/K[4](130 0 obj SENonStruct NonStruct)/K[1](133 0 obj SEP P)/K[0](134 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](51 0 obj PDStructTreeRoot)/K[0](85 0 obj SEDocument Document)/K[4](130 0 obj SENonStruct NonStruct)/K[2](137 0 obj SEL L)/K[2](144 0 obj SELI LI)/K[1](146 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+          </rule>
+        </details>
+      </validationReport>
+      <duration start="1798763306332" finish="1798763307449">00:00:01.117</duration>
+    </job>
+  </jobs>
+  <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
+    <validationReports compliant="0" nonCompliant="1" failedJobs="0">1</validationReports>
+    <featureReports failedJobs="0">0</featureReports>
+    <repairReports failedJobs="0">0</repairReports>
+    <duration start="1798763306282" finish="1798763307474">00:00:01.192</duration>
+  </batchSummary>
+</report>
