@@ -72,5 +72,5 @@ are upper limits. veraPDF does not check any of this.
 | gotenberg | 59 of 59 | 0 | 16 of 16 | 216 of 216 | 44 of 44 | 11 of 11 | 19 of 19 |
 | gotenberg-aggressive | 59 of 59 | 0 | 16 of 16 | 216 of 216 | 44 of 44 | 11 of 11 | 19 of 19 |
 | gotenberg-guessed-tags | 20 of 59 | 42 | 0 of 16 | 0 of 216 | 0 of 44 | 11 of 11 | 0 of 19 |
-| weasyprint | 50 of 59 | 18 | 12 of 16 | 216 of 216 | 44 of 44 | 11 of 11 | 19 of 19 |
+| weasyprint | 59 of 59 | 9 | 12 of 16 | 216 of 216 | 44 of 44 | 11 of 11 | 19 of 19 |
 | polydoc | 59 of 59 | 0 | 16 of 16 | 216 of 216 | 44 of 44 | 11 of 11 | 19 of 19 |

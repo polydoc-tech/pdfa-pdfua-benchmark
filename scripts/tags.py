@@ -5,6 +5,7 @@ import json
 import re
 import subprocess
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import pikepdf
@@ -16,16 +17,17 @@ def headings(path):
         ["pdfinfo", "-struct-text", "-enc", "UTF-8", str(path)], check=True, text=True, capture_output=True
     ).stdout
     found = []
-    depth = None
+    # A heading tag can hold another one, and the outer one owns the text of both.
+    parents = []
     for line in tree.splitlines():
         indent = len(line) - len(line.lstrip())
-        if depth is not None and indent <= depth:
-            depth = None
+        parents = [(depth, item) for depth, item in parents if indent > depth]
         if match := re.match(r" *(H[1-6])\b", line):
             found.append([match[1], ""])
-            depth = indent
-        elif depth is not None and line.lstrip().startswith('"'):
-            found[-1][1] += line.strip()[1:-1]
+            parents.append((indent, found[-1]))
+        elif line.lstrip().startswith('"'):
+            for _, item in parents:
+                item[1] += line.strip()[1:-1]
     return found
 
 
@@ -62,4 +64,6 @@ def tags(path):
 
 
 folder = Path("/run/pdf")
-print(json.dumps({p.relative_to(folder).as_posix(): tags(p) for p in sorted(folder.rglob("*.pdf"))}))
+pdfs = sorted(folder.rglob("*.pdf"))
+with ProcessPoolExecutor(8) as pool:
+    print(json.dumps({p.relative_to(folder).as_posix(): found for p, found in zip(pdfs, pool.map(tags, pdfs))}))
