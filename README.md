@@ -24,6 +24,7 @@ Files that pass veraPDF, out of ten:
 - The files with guessed tags pass most often and keep the least. None of the 19 tables has a table tag,
   none of the 44 list items has a list tag, and all 16 alternative texts are gone. The pictures on two
   pages have texts such as "Image: X6" instead.
+- With `aggressive=true`, page 05 passes because each `<figure>` gets the text "Figure".
 - WeasyPrint runs no JavaScript. The chart on page 10 is missing, and the file passes. The amounts on page 03
   have no thousands separators, because a script adds them.
 - On page 9 the Arabic text looks right in all files. Copied out of WeasyPrint's file, it has wrong
