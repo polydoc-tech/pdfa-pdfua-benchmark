@@ -31,6 +31,7 @@ Files that pass veraPDF, out of ten:
 - In PolyDoc's two PDF/A files of page 9, the bold Japanese text shows other characters. veraPDF reports the
   font, but not that the text is wrong, and the character count below does not see it either: the right
   characters are still stored behind the wrong shapes.
+  PolyDoc fixed this later the same day. The files and numbers here are from before the fix.
 - On page 9 the Arabic text looks right in all files. Copied out of WeasyPrint's file, it has wrong
   letters. Gotenberg's file loses three characters.
 
