@@ -1,15 +1,45 @@
 {
  "headings": [
-  "H1",
-  "H2",
-  "H2",
-  "H2",
-  "H2",
-  "H2",
-  "H2",
-  "H2",
-  "H2",
-  "H2"
+  [
+   "H1",
+   "Minutes"
+  ],
+  [
+   "H2",
+   "26/101\n Attendance"
+  ],
+  [
+   "H2",
+   "26/102\n Declarations of interest"
+  ],
+  [
+   "H2",
+   "26/103\n Minutes of the last meeting"
+  ],
+  [
+   "H2",
+   "26/104\n Questions from the public"
+  ],
+  [
+   "H2",
+   "26/105\n Planning applications"
+  ],
+  [
+   "H2",
+   "26/106\n Mill Green: path and seating"
+  ],
+  [
+   "H2",
+   "26/107\n Finance"
+  ],
+  [
+   "H2",
+   "26/108\n Actions"
+  ],
+  [
+   "H2",
+   "26/109\n Next meeting"
+  ]
  ],
  "alts": [
   "Logo",

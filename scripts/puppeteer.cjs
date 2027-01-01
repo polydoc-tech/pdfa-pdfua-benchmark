@@ -14,7 +14,7 @@ const puppeteer = require("puppeteer");
     const structure = await page.evaluate(() => {
       const all = (selector) => [...document.body.querySelectorAll(selector)];
       return {
-        headings: all("h1, h2, h3, h4, h5, h6").map((heading) => heading.tagName),
+        headings: all("h1, h2, h3, h4, h5, h6").map((heading) => [heading.tagName, heading.innerText]),
         alts: [
           ...all("img").map((image) => image.alt),
           ...all("svg[role=img]").map((image) => image.getAttribute("aria-label")),

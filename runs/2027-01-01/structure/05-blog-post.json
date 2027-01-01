@@ -1,8 +1,17 @@
 {
  "headings": [
-  "H1",
-  "H2",
-  "H2"
+  [
+   "H1",
+   "A week on the coast path"
+  ],
+  [
+   "H2",
+   "Days one to three: the cliffs"
+  ],
+  [
+   "H2",
+   "Days four to six: the dunes"
+  ]
  ],
  "alts": [
   "Drawing of a coast at sunset: three headlands behind each other, a white lighthouse on the nearest one",

@@ -1,6 +1,9 @@
 {
  "headings": [
-  "H1"
+  [
+   "H1",
+   "Bill of materials"
+  ]
  ],
  "alts": [],
  "TH": 100,

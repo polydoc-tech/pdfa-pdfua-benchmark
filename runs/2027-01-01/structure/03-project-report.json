@@ -1,14 +1,41 @@
 {
  "headings": [
-  "H1",
-  "H2",
-  "H2",
-  "H2",
-  "H3",
-  "H2",
-  "H2",
-  "H2",
-  "H2"
+  [
+   "H1",
+   "Rehabilitation of the Weir Lane footbridge"
+  ],
+  [
+   "H2",
+   "1. Summary"
+  ],
+  [
+   "H2",
+   "2. Condition before the work"
+  ],
+  [
+   "H2",
+   "3. Work carried out"
+  ],
+  [
+   "H3",
+   "Changes from the design"
+  ],
+  [
+   "H2",
+   "4. Cost"
+  ],
+  [
+   "H2",
+   "5. Tests and acceptance"
+  ],
+  [
+   "H2",
+   "6. Maintenance"
+  ],
+  [
+   "H2",
+   "7. Records filed with this report"
+  ]
  ],
  "alts": [
   "Logo",

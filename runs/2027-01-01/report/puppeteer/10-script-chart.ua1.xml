@@ -23,13 +23,13 @@
           </rule>
         </details>
       </validationReport>
-      <duration start="1798763258160" finish="1798763258772">00:00:00.612</duration>
+      <duration start="1798763943271" finish="1798763943874">00:00:00.603</duration>
     </job>
   </jobs>
   <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
     <validationReports compliant="0" nonCompliant="1" failedJobs="0">1</validationReports>
     <featureReports failedJobs="0">0</featureReports>
     <repairReports failedJobs="0">0</repairReports>
-    <duration start="1798763258110" finish="1798763258800">00:00:00.690</duration>
+    <duration start="1798763943211" finish="1798763943917">00:00:00.706</duration>
   </batchSummary>
 </report>

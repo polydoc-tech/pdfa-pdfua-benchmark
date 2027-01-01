@@ -48,6 +48,10 @@ POLYDOC_OPTIONS = {
     "a": {"pdfa": {"level": "2b"}},
     "both": {"pdfua": {}, "pdfa": {"level": "2b"}},
 }
+NOT_RUN = {
+    ("weasyprint", "both"),  # no such option
+    ("gotenberg-guessed-tags", "a"),  # PDF/A-2b does not need tags
+}
 SHOWCASE = 3  # the first pages are PolyDoc's own examples
 RUN_TOOLS = ["puppeteer", "gotenberg", "gotenberg-aggressive", "gotenberg-guessed-tags", "weasyprint", "polydoc"]
 TAG_KINDS = ["headings", "alts", "TH", "LI", "Link", "Table"]
@@ -56,7 +60,7 @@ TAG_KINDS = ["headings", "alts", "TH", "LI", "Link", "Table"]
 def docker(*args, **kwargs):
     done = subprocess.run(["docker", *args], text=True, capture_output=True, **kwargs)
     if done.returncode:
-        sys.exit(f"docker {args[0]}: exit {done.returncode}\n{done.stderr[-2000:]}")
+        sys.exit(f"docker {args[0]}: exit {done.returncode}\n{done.stdout[-2000:]}{done.stderr[-2000:]}")
     return done.stdout
 
 
@@ -104,8 +108,9 @@ def run_weasyprint(out):
             "run", "--rm", "-u", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp",
             "-v", f"{ROOT / 'pages'}:/pages:ro", "-v", f"{folder}:/out",
             "-v", f"{ROOT / 'tools/weasyprint'}:/tool:ro", WEASYPRINT, "sh", "-c",
-            'for page in /pages/*.html; do echo "$page"; '
-            f'weasyprint {style}--pdf-variant {variant} "$page" "/out/$(basename "$page" .html).pdf" 2>&1; done',
+            'status=0; for page in /pages/*.html; do echo "$page"; '
+            f'weasyprint {style}--pdf-variant {variant} "$page" "/out/$(basename "$page" .html).pdf" 2>&1 || status=1; '
+            "done; exit $status",
         )
         # Its warnings quote whole data URIs.
         (folder / "log.txt").write_text("".join(f"{line[:300]}\n" for line in log.splitlines()))
@@ -138,7 +143,7 @@ def gotenberg(page, target, tool):
     return pdf, {k: v for k, v in headers.items() if k.lower().startswith("gotenberg-")}
 
 
-def run_gotenberg(out, jobs, tool):
+def run_gotenberg(out, targets, tool):
     container = docker("run", "-d", "--rm", "-p", "127.0.0.1:13123:3000", GOTENBERG).strip()
     try:
         for _ in range(60):
@@ -148,14 +153,13 @@ def run_gotenberg(out, jobs, tool):
             except OSError:
                 time.sleep(0.5)
         answers = {}
-        for page, target in jobs:
+        for page, target in ((page, target) for page in PAGES for target in targets):
             pdf, headers = gotenberg(page, target, tool)
             path = out / "pdf" / tool / target / f"{page.stem}.pdf"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(pdf)
             answers[f"{target}/{page.stem}"] = headers
-        if answers:
-            (out / "pdf" / tool / "headers.json").write_text(json.dumps(answers, indent=2) + "\n")
+        (out / "pdf" / tool / "headers.json").write_text(json.dumps(answers, indent=2) + "\n")
     finally:
         docker("stop", container)
 
@@ -214,13 +218,27 @@ def characters(text):
     return Counter(c for c in unicodedata.normalize("NFKC", text) if unicodedata.category(c)[0] in "LNPS")
 
 
+def text_area(page):
+    """Top and height, in points, of the area inside the margins of an A4 page."""
+    margins = re.search(r"@page \{\s*size: A4;\s*margin: ([^;]+);", page.read_text("utf-8"))[1].split()
+    top, bottom = float(margins[0].removesuffix("mm")), float(margins[2 if len(margins) > 2 else 0].removesuffix("mm"))
+    return f"{round(top * 72 / 25.4)} {round((297 - top - bottom) * 72 / 25.4)}"
+
+
 def text_check(out):
-    """Characters of the page that are not in the PDF. Order and line breaks don't count."""
+    """Characters of the page that are not in the PDF. Order and line breaks don't count.
+
+    Page numbers and running headers are not part of the page's text, and would hide a loss.
+    So only the area between the top and the bottom margin is read."""
     pdfs = sorted((out / "pdf").rglob("*.pdf"))
-    script = 'while read -r f; do pdftotext -enc UTF-8 "/run/$f" - | tr "\\n\\f" "  "; echo; done'
+    script = (
+        "while read -r f top height; do "
+        'pdftotext -enc UTF-8 -r 72 -x 0 -y $top -W 1000 -H $height "/run/$f" - | tr "\\n\\f" "  "; echo; done'
+    )
+    areas = {page.stem: text_area(page) for page in PAGES}
     texts = docker(
         "run", "--rm", "-i", "-v", f"{out}:/run:ro", WEASYPRINT, "sh", "-c", script,
-        input="".join(f"{pdf.relative_to(out)}\n" for pdf in pdfs),
+        input="".join(f"{pdf.relative_to(out)} {areas[pdf.stem]}\n" for pdf in pdfs),
     ).split("\n")
     missing = {}
     for pdf, text in zip(pdfs, texts):
@@ -232,9 +250,15 @@ def text_check(out):
     return missing
 
 
+def heading(level, text):
+    """Arabic is left out of the comparison, because its letters are not read back the same way."""
+    letters = (c for c in unicodedata.normalize("NFKC", text) if unicodedata.category(c)[0] in "LN")
+    return level, "".join(c for c in letters if unicodedata.bidirectional(c) != "AL")
+
+
 def tag_check(out):
-    """How many headings (with their level), alternative texts, header cells, list items,
-    links and tables of the page have a tag in the PDF."""
+    """What the tags of each PDF keep of the page: headings with the same level and text, the
+    same alternative texts, and the number of header cells, list items, links and tables."""
     found = json.loads(docker(
         "run", "--rm", "-v", f"{out}:/run:ro", "-v", f"{ROOT / 'scripts'}:/scripts:ro", WEASYPRINT,
         "python", "/scripts/tags.py",
@@ -245,6 +269,8 @@ def tag_check(out):
         kept[name] = {}
         for kind in TAG_KINDS:
             expected, actual = page[kind], tags.get(kind, 0)
+            if kind == "headings":
+                expected, actual = ([heading(*item) for item in items] for items in (expected, actual or []))
             if isinstance(expected, list):
                 count = (Counter(expected) & Counter(actual)).total()
                 kept[name][kind] = {"page": len(expected), "kept": count, "in_pdf": len(actual)}
@@ -264,6 +290,8 @@ def results(out):
             for target, flavours in TARGETS.items():
                 folder = tool if tool == "puppeteer" else f"{tool}/{target}"
                 if not (out / "pdf" / folder / f"{page.stem}.pdf").exists():
+                    if (tool, target) not in NOT_RUN:
+                        sys.exit(f"{folder}/{page.stem}.pdf is missing")
                     continue
                 checks = {f: verdict(out / "report" / folder / f"{page.stem}.{f}.xml") for f in flavours}
                 entry[target] = {
@@ -294,9 +322,6 @@ def results(out):
         row = []
         for target in names:
             entries = [data[tool][page.stem].get(target) for page in PAGES]
-            # Aggressive runs only where the normal run failed.
-            if tool == "gotenberg-aggressive":
-                entries = [e or data["gotenberg"][p.stem][target] for e, p in zip(entries, PAGES)]
             if None in entries:
                 row += ["", "", ""]
                 continue
@@ -304,7 +329,7 @@ def results(out):
             row += [f"{sum(part)} of {len(part)}" for part in (passed, passed[:SHOWCASE], passed[SHOWCASE:])]
         lines.append(f"| {tool} | " + " | ".join(row) + " |")
     lines += [
-        "", "An empty cell means that the tool has no such option, or that the mode was not run.",
+        "", "WeasyPrint has no option for both in one file. Guessed tags were not run for PDF/A-2b, which needs none.",
         "A failed cell below names the rules that veraPDF reported.", "",
     ]
     for target, name in names.items():
@@ -318,17 +343,20 @@ def results(out):
         lines.append("")
     lines += [
         "## What the PDF/UA-1 files keep of the page's structure", "",
-        "Elements of all ten pages that have the right tag in the PDF. A heading counts when its level is",
-        "right, a picture when its alternative text is there. veraPDF does not check this.", "",
-        "| Tool | headings | alternative texts | header cells | list items | links | tables |",
-        "|---|---|---|---|---|---|---|",
+        "All ten pages together. A heading counts when the PDF has one with the same level and text, a",
+        "picture when its alternative text is there. For the others only the numbers are compared, so these",
+        "are upper limits. veraPDF does not check any of this.", "",
+        "| Tool | headings | other heading tags | alternative texts | header cells | list items | links | tables |",
+        "|---|---|---|---|---|---|---|---|",
     ]
     for tool in RUN_TOOLS:
         entries = [e.get("ua") or e.get("both") for e in data[tool].values()]
         if None in entries:
             continue
         sums = [[sum(e["tags"][kind][key] for e in entries) for key in ("kept", "page")] for kind in TAG_KINDS]
-        lines.append(f"| {tool} | " + " | ".join(f"{kept} of {total}" for kept, total in sums) + " |")
+        cells = [f"{kept} of {total}" for kept, total in sums]
+        cells.insert(1, str(sum(e["tags"]["headings"]["in_pdf"] - e["tags"]["headings"]["kept"] for e in entries)))
+        lines.append(f"| {tool} | " + " | ".join(cells) + " |")
     (out / "results.md").write_text("\n".join(lines) + "\n")
     return data
 
@@ -345,25 +373,18 @@ def main():
         for name, step in (
             ("puppeteer", lambda: run_puppeteer(out)),
             ("weasyprint", lambda: run_weasyprint(out)),
-            ("gotenberg", lambda: run_gotenberg(out, [(p, t) for p in PAGES for t in TARGETS], "gotenberg")),
+            ("gotenberg", lambda: run_gotenberg(out, TARGETS, "gotenberg")),
+            ("gotenberg-aggressive", lambda: run_gotenberg(out, TARGETS, "gotenberg-aggressive")),
+            ("gotenberg-guessed-tags", lambda: run_gotenberg(out, ["ua", "both"], "gotenberg-guessed-tags")),
             ("polydoc", lambda: run_polydoc(out)),
         ):
             start = time.time()
             step()
             verapdf(out, name)
             print(f"{name}: {time.time() - start:.0f} s", flush=True)
-        failed = [
-            (p, t)
-            for p in PAGES
-            for t, flavours in TARGETS.items()
-            if not all(verdict(out / f"report/gotenberg/{t}/{p.stem}.{f}.xml")["passed"] for f in flavours)
-        ]
-        run_gotenberg(out, failed, "gotenberg-aggressive")
-        verapdf(out, "gotenberg-aggressive")
-        run_gotenberg(out, [(p, t) for p in PAGES for t in ("ua", "both")], "gotenberg-guessed-tags")
-        verapdf(out, "gotenberg-guessed-tags")
     results(out)
     print((out / "results.md").read_text())
 
 
-main()
+if __name__ == "__main__":
+    main()

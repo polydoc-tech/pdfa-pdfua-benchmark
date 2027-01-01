@@ -1,9 +1,21 @@
 {
  "headings": [
-  "H1",
-  "H2",
-  "H2",
-  "H2"
+  [
+   "H1",
+   "Desk lamp L2"
+  ],
+  [
+   "H2",
+   "Made to be repaired"
+  ],
+  [
+   "H2",
+   "Dimensions"
+  ],
+  [
+   "H2",
+   "Colours"
+  ]
  ],
  "alts": [
   "Lumen",

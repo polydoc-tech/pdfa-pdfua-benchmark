@@ -13,13 +13,13 @@
       <validationReport jobEndStatus="normal" profileName="PDF/UA-1 validation profile" statement="PDF file is compliant with Validation Profile requirements." isCompliant="true">
         <details passedRules="106" failedRules="0" passedChecks="3351" failedChecks="0"></details>
       </validationReport>
-      <duration start="1798763410155" finish="1798763411416">00:00:01.261</duration>
+      <duration start="1798764034555" finish="1798764036067">00:00:01.512</duration>
     </job>
   </jobs>
   <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
     <validationReports compliant="1" nonCompliant="0" failedJobs="0">1</validationReports>
     <featureReports failedJobs="0">0</featureReports>
     <repairReports failedJobs="0">0</repairReports>
-    <duration start="1798763410052" finish="1798763411442">00:00:01.390</duration>
+    <duration start="1798764034423" finish="1798764036131">00:00:01.708</duration>
   </batchSummary>
 </report>

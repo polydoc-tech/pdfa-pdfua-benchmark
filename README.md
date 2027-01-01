@@ -22,7 +22,8 @@ Files that pass veraPDF, out of ten:
 **A pass is not the whole story.** veraPDF cannot see these:
 
 - The files with guessed tags pass most often and keep the least. None of the 19 tables has a table tag,
-  none of the 44 list items has a list tag, and all 16 alternative texts are gone. The pictures on two
+  none of the 44 list items has a list tag, and all 16 alternative texts are gone. Of 59 headings, 20 have
+  the right tag, and 42 heading tags sit on other text or have another level. The pictures on two
   pages have texts such as "Image: X6" instead.
 - With `aggressive=true`, page 05 passes because each `<figure>` gets the text "Figure".
 - WeasyPrint runs no JavaScript. The chart on page 10 is missing, and the file passes. The amounts on page 03
@@ -65,8 +66,8 @@ documentation names.
   PDF/A or PDF/UA.
 - **Gotenberg**: the Chromium route with the
   [`remediate`](https://gotenberg.dev/docs/pdf/remediate) stage, title and language. Its documentation
-  recommends `nativeTaggedPdf=true`, so that the tags follow the HTML. Where a file fails, the page is
-  also run with `aggressive=true`. A third mode leaves `nativeTaggedPdf` off, and `remediate` then guesses
+  recommends `nativeTaggedPdf=true`, so that the tags follow the HTML. A second mode adds
+  `aggressive=true`. A third mode leaves `nativeTaggedPdf` off, and `remediate` then guesses
   the tags.
 - **WeasyPrint**: `--pdf-variant pdf/ua-1` and `--pdf-variant pdf/a-2b`. For PDF/A, a style sheet sets
   `image-rendering: crisp-edges`, as its
@@ -79,17 +80,20 @@ documentation names.
 veraPDF 1.30.4 checks every file. PolyDoc also uses veraPDF for its own check, in another version, and
 that verdict is not used here.
 
-Two more checks compare each PDF with its page: the characters, and the tags for headings, alternative
-texts, header cells, list items, links and tables.
+Two more checks compare each PDF with its page. One counts the characters that are missing. The other
+compares the tags: the text and level of each heading, the alternative texts, and the number of header
+cells, list items, links and tables.
 
 ## Run it yourself
 
-You need Docker, Python 3 and a PolyDoc API key. A run uses 30 conversions.
+You need Docker, Python 3 and a PolyDoc API key. A run takes about four minutes and uses 30 conversions.
 
 ```bash
 docker build -t pdf-benchmark-weasyprint tools/weasyprint
-POLYDOC_API_KEY_FILE=path/to/key ./run.py 2027-01-01
+POLYDOC_API_KEY_FILE=path/to/key ./run.py "$(date +%F)"
 ```
+
+`./run.py --only-results 2027-01-01` counts the files of a run again, without printing anything.
 
 The date is the name of the folder in `runs/`. Each run keeps its own PDFs and reports, and old runs are
 not changed. The exact versions are in `run.py` and `tools/weasyprint/requirements.txt`. The public API

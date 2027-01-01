@@ -808,13 +808,13 @@
           </rule>
         </details>
       </validationReport>
-      <duration start="1798763417449" finish="1798763418463">00:00:01.014</duration>
+      <duration start="1798764042299" finish="1798764043349">00:00:01.050</duration>
     </job>
   </jobs>
   <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
     <validationReports compliant="0" nonCompliant="1" failedJobs="0">1</validationReports>
     <featureReports failedJobs="0">0</featureReports>
     <repairReports failedJobs="0">0</repairReports>
-    <duration start="1798763417381" finish="1798763418493">00:00:01.112</duration>
+    <duration start="1798764042211" finish="1798764043392">00:00:01.181</duration>
   </batchSummary>
 </report>

@@ -2,18 +2,37 @@
 prints them as JSON: headings, alternative texts, and counts of the other elements."""
 
 import json
+import re
+import subprocess
 from collections import Counter
 from pathlib import Path
 
 import pikepdf
 
-HEADINGS = {"H1", "H2", "H3", "H4", "H5", "H6"}
+
+def headings(path):
+    """[level, text] of every heading tag. Poppler prints the tags as an indented tree."""
+    tree = subprocess.run(
+        ["pdfinfo", "-struct-text", "-enc", "UTF-8", str(path)], check=True, text=True, capture_output=True
+    ).stdout
+    found = []
+    depth = None
+    for line in tree.splitlines():
+        indent = len(line) - len(line.lstrip())
+        if depth is not None and indent <= depth:
+            depth = None
+        if match := re.match(r" *(H[1-6])\b", line):
+            found.append([match[1], ""])
+            depth = indent
+        elif depth is not None and line.lstrip().startswith('"'):
+            found[-1][1] += line.strip()[1:-1]
+    return found
 
 
 def tags(path):
     with pikepdf.open(path) as pdf:
         root = pdf.Root.get("/StructTreeRoot")
-        found = {"headings": [], "alts": []}
+        found = {"headings": headings(path), "alts": []}
         counts = Counter()
         if root is None:
             return {**found, **counts}
@@ -33,9 +52,7 @@ def tags(path):
             for _ in range(5):
                 kind = roles.get(kind, kind)
             kind = kind.lstrip("/")
-            if kind in HEADINGS:
-                found["headings"].append(kind)
-            elif kind == "Figure" and str(node.get("/Alt", "")).strip():
+            if kind == "Figure" and str(node.get("/Alt", "")).strip():
                 found["alts"].append(str(node["/Alt"]))
             elif kind in ("TH", "LI", "Link", "Table"):
                 counts[kind] += 1
