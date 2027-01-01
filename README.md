@@ -28,6 +28,9 @@ Files that pass veraPDF, out of ten:
 - With `aggressive=true`, page 05 passes because each `<figure>` gets the text "Figure".
 - WeasyPrint runs no JavaScript. The chart on page 10 is missing, and the file passes. The amounts on page 03
   have no thousands separators, because a script adds them.
+- In PolyDoc's two PDF/A files of page 9, the bold Japanese text shows other characters. veraPDF reports the
+  font, but not that the text is wrong, and the character count below does not see it either: the right
+  characters are still stored behind the wrong shapes.
 - On page 9 the Arabic text looks right in all files. Copied out of WeasyPrint's file, it has wrong
   letters. Gotenberg's file loses three characters.
 
