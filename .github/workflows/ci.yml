@@ -1,0 +1,15 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # Renovate is off in this repository, because the tool versions belong to dated runs. So
+  # nothing moves this pin: change it by hand.
+  guard:
+    uses: polydoc-tech/.github/.github/workflows/guard.yml@ef4a1233042f8ab60c23bec0a39f516afb1e8311 # main
