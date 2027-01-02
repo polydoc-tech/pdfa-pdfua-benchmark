@@ -89,10 +89,10 @@ def run_puppeteer(out):
     (out / "structure").mkdir()
     docker(
         "run", "--rm", "--init", "-u", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp",
-        "-e", "PUPPETEER_CACHE_DIR=/home/pptruser/.cache/puppeteer",
         "-v", f"{ROOT / 'pages'}:/pages:ro", "-v", f"{out}:/out",
-        "-v", f"{ROOT / 'scripts/puppeteer.cjs'}:/home/pptruser/run.cjs:ro",
-        "-w", "/home/pptruser", PUPPETEER, "node", "run.cjs",
+        "-v", f"{ROOT / 'scripts/puppeteer.cjs'}:/run.cjs:ro", PUPPETEER, "sh", "-c",
+        # The image's working directory holds the browser and the puppeteer package.
+        'PUPPETEER_CACHE_DIR="$PWD/.cache/puppeteer" NODE_PATH="$PWD/node_modules" exec node /run.cjs',
     )
 
 
