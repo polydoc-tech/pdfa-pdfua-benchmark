@@ -6,7 +6,7 @@ has the pages, the PDFs, the raw veraPDF reports and the scripts.
 **[PolyDoc](https://polydoc.tech) runs this benchmark and is one of the four tools.** Its failures are
 published as measured. If a tool is used in a way that puts it at a disadvantage, please open an issue.
 
-## Result of 1 January 2027
+## Result of 2 January 2027
 
 Files that pass veraPDF, out of ten:
 
@@ -17,7 +17,12 @@ Files that pass veraPDF, out of ten:
 | The same with `aggressive=true` | 5 | 10 | 5 |
 | Gotenberg 9.19.1, tags guessed from the layout | 9 | not run | 9 |
 | WeasyPrint 70.0 | 5 | 10 | no option |
-| PolyDoc API on 1 January 2027 | 6 | 9 | 6 |
+| PolyDoc API on 2 January 2027 | 10 | 10 | 10 |
+| PolyDoc API on 1 January 2027, before the fixes | 6 | 9 | 6 |
+
+**PolyDoc knew the test.** After the first run we fixed what it showed, and then ran the same ten pages
+again. So 10 of 10 says that these faults are gone. It doesn't say that every page passes on PolyDoc. The
+other tools ran in the same versions as on 1 January, and every pass and every failed rule is the same.
 
 **A pass is not the whole story.** veraPDF cannot see these:
 
@@ -28,14 +33,17 @@ Files that pass veraPDF, out of ten:
 - With `aggressive=true`, page 05 passes because each `<figure>` gets the text "Figure".
 - WeasyPrint runs no JavaScript. The chart on page 10 is missing, and the file passes. The amounts on page 03
   have no thousands separators, because a script adds them.
-- In PolyDoc's two PDF/A files of page 9, the bold Japanese text shows other characters. veraPDF reports the
-  font, but not that the text is wrong, and the character count below does not see it either: the right
-  characters are still stored behind the wrong shapes.
-  PolyDoc fixed this later the same day. The files and numbers here are from before the fix.
+- On page 06, PolyDoc puts the icons "!" and "i" into the headings beside them, so one heading reads "iPlanned
+  work on 20 December". In the HTML the icons belong to the box around the heading. In the first run these
+  icons had no tag, and the page failed.
+- In the first run, the bold Japanese text in PolyDoc's two PDF/A files of page 9 showed other characters.
+  veraPDF reported the font, but not that the text was wrong, and the character count below did not see it
+  either: the right characters were still stored behind the wrong shapes. Since the fix, the page looks right.
 - On page 9 the Arabic text looks right in all files. Copied out of WeasyPrint's file, it has wrong
   letters. Gotenberg's file loses three characters.
 
-Every page, every rule and the tag counts: [runs/2027-01-01/results.md](runs/2027-01-01/results.md).
+Every page, every rule and the tag counts: [2 January 2027](runs/2027-01-02/results.md),
+[1 January 2027](runs/2027-01-01/results.md).
 
 ## The pages
 
@@ -51,10 +59,11 @@ Every page, every rule and the tag counts: [runs/2027-01-01/results.md](runs/202
 | [10 script chart](pages/10-script-chart.html) | A chart drawn by JavaScript, with a text alternative |
 
 On the three examples PolyDoc has a head start, so `results.md` also counts the seven new pages alone.
-There PolyDoc passes PDF/UA-1 on 3, Gotenberg on 3, 4 or 6 depending on the mode, and WeasyPrint on 4.
+In the first run PolyDoc passed PDF/UA-1 there on 3, Gotenberg on 3, 4 or 6 depending on the mode, and
+WeasyPrint on 4. In the second run PolyDoc passed on all 7, and the others did not change.
 
 The pages were committed before the first run and have not changed since. We chose patterns that are
-common in HTML, and knew from earlier tests that PolyDoc fails on some of them. All pages are valid HTML
+common in HTML, and knew from earlier tests that PolyDoc failed on some of them. All pages are valid HTML
 according to the [Nu Html Checker](https://validator.github.io/validator/).
 
 Fonts and pictures are inside each file. Two details still depend on the machine: the company name on
@@ -90,7 +99,7 @@ cells, list items, links and tables.
 
 ## Run it yourself
 
-You need Docker, Python 3 and a PolyDoc API key. A run takes about four minutes and uses 30 conversions.
+You need Docker, Python 3 and a PolyDoc API key. A run takes about five minutes and uses 30 conversions.
 
 ```bash
 docker build -t pdf-benchmark-weasyprint tools/weasyprint

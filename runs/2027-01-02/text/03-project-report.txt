@@ -1,0 +1,106 @@
+Acme Engineering
+Civil Works
+Project Report
+Reference:	CW-2026-014
+Version:	1.0
+Date:	27 November 2026
+Rehabilitation of the Weir Lane footbridge
+
+November 2026
+
+Structure	Footbridge FB-07, built 1961
+Works period	4 May to 16 October 2026
+Final cost	EUR 385,700
+Records series	Structures, project files
+Retention	Life of the structure
+
+Sample document. The company, the bridge and all figures are made up.
+
+1. Summary
+
+The Weir Lane footbridge carries a walking and cycling route over the mill stream. An inspection in 2024 found corrosion in the bottom chord, two seized bearings and a deck that had become slippery. The bridge was repaired between May and October 2026 and reopened on 17 October 2026.
+
+The work cost EUR 385,700 against a budget of EUR 370,000. The difference of EUR 15,700 came from the contingency of EUR 37,000. Every acceptance test passed. The next principal inspection is due in 2032.
+
+Figure 1. Side view, looking upstream. 1: bottom chord. 2: bearings, at both ends. 3: deck. 4: east abutment. Not to scale.
+
+2. Condition before the work
+
+The principal inspection of September 2024 recorded these defects:
+
+Loss of up to 2.1 mm of steel in the bottom chord, in three of the twelve panels.
+Two of four bearings seized, so the bridge could not expand in summer.
+Coating broken down over about 40 percent of the steel surface.
+Timber deck worn smooth, with a slip resistance value of 24 when wet.
+Blocked drainage behind the east abutment, with water seeping through the joint.
+3. Work carried out
+Table 1. Work packages and dates
+Work package	What was done	Dates
+Site set-up	Enclosed scaffold over the full span, signed diversion for walkers and cyclists	4 to 22 May
+Blasting and coating	Old coating removed inside the enclosure, three new coats applied	25 May to 17 July
+Steel repairs	Bottom chord plated in five panels, 24 welds	15 June to 10 July
+Bearings and joint	All four bearings and the east expansion joint replaced	20 July to 7 August
+New deck	Timber replaced with 48 gritted composite panels	10 August to 18 September
+Abutments	Drain cleared and extended by 14 m, 9 m² of masonry repointed	31 August to 2 October
+Tests and handover	Load test, final inspection, site cleared	5 to 16 October
+Changes from the design
+
+Blasting showed corrosion in two more panels than the inspection had found. The design engineer approved plating five panels instead of three on 11 June 2026 (change note CN-02). The drain was extended by 14 m, because the old outlet lay below the summer water level (change note CN-03). No other change affected the structure.
+
+4. Cost
+Site set-up and scaffold
+41,200
+Blasting and corrosion protection
+93,500
+Steel repairs
+68,400
+New deck
+79,900
+Bearings and expansion joint
+30,600
+Abutments and drainage
+47,300
+Supervision and testing
+24,800
+
+Figure 2. Final cost of each work package in EUR (bar), and its budget (upright line).
+
+Table 2. Budget and final cost in EUR, without VAT
+Work package	Budget	Final cost	Difference
+Site set-up and scaffold	38,000	41,200	+3,200
+Blasting and corrosion protection	96,000	93,500	−2,500
+Steel repairs	54,000	68,400	+14,400
+New deck	82,000	79,900	−2,100
+Bearings and expansion joint	31,000	30,600	−400
+Abutments and drainage	44,000	47,300	+3,300
+Supervision and testing	25,000	24,800	−200
+Total	370,000	385,700	+15,700
+
+The two extra panels account for the difference in steel repairs. The longer drain accounts for the difference in the abutments. The scaffold stayed up nine days longer than planned.
+
+5. Tests and acceptance
+Table 3. Acceptance tests and results
+Test	Required by the contract	Result	Date
+Coating thickness, mean of 60 readings	At least 280 µm	312 µm, passed	16 July
+Coating adhesion, lowest of 6	At least 5.0 MPa	7.8 MPa, passed	17 July
+Weld inspection, magnetic particle	No cracks in 24 welds	None found, passed	10 July
+Slip resistance of the deck, wet	At least 36	52, passed	18 September
+Load test, deflection at mid-span	At most 14.0 mm	11.2 mm, passed	7 October
+
+The final inspection on 14 October 2026 recorded four minor defects. The contractor corrected all four by 16 October. The defects liability period ends on 16 October 2028.
+
+6. Maintenance
+Clear the abutment drains every autumn.
+Wash the deck and the bottom chord every spring, to remove de-icing salt.
+Check the bearings and the expansion joint every two years.
+Expect the first maintenance coat after about 15 years.
+7. Records filed with this report
+Table 4. Documents in the project file
+Reference	Document	Date
+CW-2026-014-01	Principal inspection report	18 September 2024
+CW-2026-014-02	As-built drawings, 12 sheets	30 October 2026
+CW-2026-014-03	Change notes CN-01 to CN-03	7 August 2026
+CW-2026-014-04	Test certificates	9 October 2026
+CW-2026-014-05	Final account	20 November 2026
+
+Approved for filing by the head of Civil Works on 27 November 2026.

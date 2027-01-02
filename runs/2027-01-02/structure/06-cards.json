@@ -1,0 +1,61 @@
+{
+ "headings": [
+  [
+   "H1",
+   "Service status, December 2026"
+  ],
+  [
+   "H2",
+   "The month in numbers"
+  ],
+  [
+   "H3",
+   "Uptime"
+  ],
+  [
+   "H3",
+   "Response time"
+  ],
+  [
+   "H3",
+   "Tickets"
+  ],
+  [
+   "H2",
+   "What happened"
+  ],
+  [
+   "H3",
+   "Short outage on 9 December"
+  ],
+  [
+   "H3",
+   "Planned work on 20 December"
+  ],
+  [
+   "H2",
+   "What is next"
+  ],
+  [
+   "H2",
+   "Plans and limits"
+  ],
+  [
+   "H3",
+   "Small"
+  ],
+  [
+   "H3",
+   "Medium"
+  ],
+  [
+   "H3",
+   "Large"
+  ]
+ ],
+ "alts": [],
+ "TH": 0,
+ "LI": 3,
+ "Link": 0,
+ "Table": 0
+}

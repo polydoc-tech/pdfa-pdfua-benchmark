@@ -1,0 +1,122 @@
+{
+  "ua/01-council-minutes": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "1e8d2daa-51c7-46ca-b8fe-734ec541b4aa",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/01-council-minutes": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "a91e47e1-7183-485a-85ed-b2be0d3c06da",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/02-fee-statement": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "1611b446-6667-4f91-b06d-df035a999849",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/02-fee-statement": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "1cdd45b7-7db5-41ce-87e8-c578c4d17aaf",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/03-project-report": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "ec9696d6-a2e4-4236-9349-3a808f2f88c7",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/03-project-report": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "3dc87560-6b00-48a8-9676-28055aabea4c",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/04-article": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "94a6a6e1-adf9-48ef-9d19-eb97108064df",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/04-article": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "585259b9-a377-4b6b-a033-ab8f61a5e5f8",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/05-blog-post": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "d7d04e9a-2f61-477b-a3ad-bf3ed92650ca",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/05-blog-post": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "ec64ace5-bbd4-4f9b-88cd-57a124bb2ac5",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/06-cards": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "dbc70f5d-5e9b-4e19-869c-df343c5dc767",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/06-cards": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "8cbe7675-9eec-43fb-9f95-022b54be371e",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/07-long-table": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "59b4163a-c231-4464-bfd2-4ecb776d6e04",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/07-long-table": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "02397b3f-438c-4c4c-9b36-d6626b76515d",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/08-images": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "5f7ccd9c-2115-4c99-8d55-8c9b005c4229",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/08-images": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "86bae1f9-b977-4c81-8ac0-6ff3e086b9d7",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/09-languages": {
+    "Gotenberg-Remediation-Residual": "196",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "2907954f-7056-4a47-90ea-cc675da561ef",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/09-languages": {
+    "Gotenberg-Remediation-Residual": "196",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "4dbace84-9ebe-4b1e-8ab1-c087662e15e3",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "ua/10-script-chart": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "7850bf16-b1e6-4555-adf7-0cae3cd635bd",
+    "Gotenberg-Version": "9.19.1"
+  },
+  "both/10-script-chart": {
+    "Gotenberg-Remediation-Residual": "0",
+    "Gotenberg-Remediation-Rolled-Back": "0",
+    "Gotenberg-Trace": "acb56c58-adfa-4f97-9cb9-7f580a3b48f3",
+    "Gotenberg-Version": "9.19.1"
+  }
+}

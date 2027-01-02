@@ -1,0 +1,8403 @@
+{
+ "puppeteer": {
+  "01-council-minutes": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.18.5-2",
+        "checks": 1,
+        "description": "Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.18.1-2",
+        "checks": 1,
+        "description": "An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 21,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 406,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.18.5-2",
+        "checks": 1,
+        "description": "Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.18.1-2",
+        "checks": 1,
+        "description": "An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 21,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 406,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   }
+  },
+  "02-fee-statement": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 3,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 33,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 1865,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 3,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 33,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 1865,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   }
+  },
+  "03-project-report": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-3",
+        "checks": 28,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.2.10-2",
+        "checks": 1,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 828,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-3",
+        "checks": 28,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.2.10-2",
+        "checks": 1,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 828,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   }
+  },
+  "04-article": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.18.5-2",
+        "checks": 11,
+        "description": "Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3"
+       },
+       {
+        "rule": "7.18.1-2",
+        "checks": 11,
+        "description": "An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.2-20",
+        "checks": 7,
+        "description": "LI element may contain only Lbl and LBody elements"
+       },
+       {
+        "rule": "7.1-5",
+        "checks": 16,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 2215,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.18.5-2",
+        "checks": 11,
+        "description": "Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3"
+       },
+       {
+        "rule": "7.18.1-2",
+        "checks": 11,
+        "description": "An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.2-20",
+        "checks": 7,
+        "description": "LI element may contain only Lbl and LBody elements"
+       },
+       {
+        "rule": "7.1-5",
+        "checks": 16,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 2215,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "05-blog-post": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 2,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 5,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.10-2",
+        "checks": 2,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 1151,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 2,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 5,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.10-2",
+        "checks": 2,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 1151,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "06-cards": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-3",
+        "checks": 11,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 324,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.2.10-2",
+        "checks": 1,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-3",
+        "checks": 11,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 324,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.2.10-2",
+        "checks": 1,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "07-long-table": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 32,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.2-43",
+        "checks": 1,
+        "description": "Table rows shall have the same number of columns (taking into account column spans)"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 1296,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 32,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.2-43",
+        "checks": 1,
+        "description": "Table rows shall have the same number of columns (taking into account column spans)"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 1296,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "08-images": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.10-2",
+        "checks": 2,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 425,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.10-2",
+        "checks": 2,
+        "description": "If the document does not contain a PDF/A OutputIntent, then all Page objects that contain transparency shall include the Group key, and the attribute dictionary that forms the value of that Group key shall include a CS entry whose value shall be used as the default blending colour space"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 425,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "09-languages": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.21.7-2",
+        "checks": 93,
+        "description": "The Unicode values specified in the ToUnicode CMap shall all be greater than zero (0), but not equal to either U+FEFF or U+FFFE"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 754,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "7.21.7-2",
+        "checks": 93,
+        "description": "The Unicode values specified in the ToUnicode CMap shall all be greater than zero (0), but not equal to either U+FEFF or U+FFFE"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 754,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       },
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "10-script-chart": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": false,
+    "checks": {
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 552,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-8",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       }
+      ]
+     },
+     "2b": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "6.1.3-1",
+        "checks": 1,
+        "description": "The file trailer dictionary shall contain the ID keyword whose value shall be File Identifiers as defined in ISO 32000-1:2008, 14.4"
+       },
+       {
+        "rule": "6.6.2.1-1",
+        "checks": 1,
+        "description": "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as defined in ISO 32000-1:2008, 14.3.2. The metadata stream dictionary shall contain entry Type with value /Metadata and entry Subtype with value /XML"
+       },
+       {
+        "rule": "6.2.4.3-2",
+        "checks": 552,
+        "description": "DeviceRGB shall only be used if a device independent DefaultRGB colour space has been set when the DeviceRGB colour space is used, or if the file has a PDF/A OutputIntent that contains an RGB destination profile"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  }
+ },
+ "gotenberg": {
+  "01-council-minutes": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   }
+  },
+  "02-fee-statement": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 3,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 3,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   }
+  },
+  "03-project-report": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   }
+  },
+  "04-article": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 16,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 16,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "05-blog-post": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 2,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 2,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "06-cards": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "07-long-table": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.2-43",
+        "checks": 1,
+        "description": "Table rows shall have the same number of columns (taking into account column spans)"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.2-43",
+        "checks": 1,
+        "description": "Table rows shall have the same number of columns (taking into account column spans)"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "08-images": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "09-languages": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.21.7-1",
+        "checks": 96,
+        "description": "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 3
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.21.7-1",
+        "checks": 96,
+        "description": "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7"
+       },
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 3
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "10-script-chart": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  }
+ },
+ "gotenberg-aggressive": {
+  "01-council-minutes": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   }
+  },
+  "02-fee-statement": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 3,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 3,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   }
+  },
+  "03-project-report": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   }
+  },
+  "04-article": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 16,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 16,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "05-blog-post": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 4
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 4
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "06-cards": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "07-long-table": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.2-43",
+        "checks": 1,
+        "description": "Table rows shall have the same number of columns (taking into account column spans)"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.2-43",
+        "checks": 1,
+        "description": "Table rows shall have the same number of columns (taking into account column spans)"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "08-images": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "09-languages": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       },
+       {
+        "rule": "7.21.7-1",
+        "checks": 96,
+        "description": "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 3
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.21.7-1",
+        "checks": 96,
+        "description": "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7"
+       },
+       {
+        "rule": "7.1-5",
+        "checks": 6,
+        "description": "All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 3
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "10-script-chart": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  }
+ },
+ "gotenberg-guessed-tags": {
+  "01-council-minutes": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 1,
+      "in_pdf": 11
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 26,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 1,
+      "in_pdf": 11
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 26,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "02-fee-statement": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 2,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 37,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 2,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 37,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "03-project-report": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 2,
+      "in_pdf": 11
+     },
+     "alts": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 47,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 9,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 2,
+      "in_pdf": 11
+     },
+     "alts": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 47,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 9,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "04-article": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 3,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 11
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 3,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 11
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "05-blog-post": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "06-cards": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 2,
+      "in_pdf": 8
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 2,
+      "in_pdf": 8
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "07-long-table": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "08-images": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 3,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 4
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 3,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 4
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "09-languages": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-3",
+        "checks": 750,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.21.7-1",
+        "checks": 96,
+        "description": "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 3
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 9,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.1-3",
+        "checks": 750,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       },
+       {
+        "rule": "7.21.7-1",
+        "checks": 96,
+        "description": "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7"
+       }
+      ]
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 3
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 9,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "10-script-chart": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  }
+ },
+ "weasyprint": {
+  "01-council-minutes": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 19
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 5
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 26,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 4,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "02-fee-statement": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 1,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 37,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "03-project-report": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 1,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 37
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 8
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 37
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 47,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 9,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "04-article": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.18.5-1",
+        "checks": 1,
+        "description": "Links shall be tagged according to ISO 32000-1:2008, 14.8.4.4.2, Link Element"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 11
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 10,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "05-blog-post": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 1,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 2,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "06-cards": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "07-long-table": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 118
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 3
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "08-images": {
+   "ua": {
+    "passed": false,
+    "checks": {
+     "ua1": {
+      "passed": false,
+      "failed_rules": [
+       {
+        "rule": "7.3-1",
+        "checks": 1,
+        "description": "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+       },
+       {
+        "rule": "7.1-3",
+        "checks": 2,
+        "description": "Content shall be marked as Artifact or tagged as real content"
+       }
+      ]
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "09-languages": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 31
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 31
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 9,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "10-script-chart": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 120
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 120
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "alts": {
+      "page": 1,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  }
+ },
+ "polydoc": {
+  "01-council-minutes": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 2455,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 26,
+      "kept": 26,
+      "in_pdf": 26
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "Table": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     }
+    }
+   }
+  },
+  "02-fee-statement": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1509,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 5,
+      "kept": 5,
+      "in_pdf": 5
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 37,
+      "kept": 37,
+      "in_pdf": 37
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     }
+    }
+   }
+  },
+  "03-project-report": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 4016,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "alts": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "TH": {
+      "page": 47,
+      "kept": 47,
+      "in_pdf": 47
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     }
+    }
+   }
+  },
+  "04-article": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 1850,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 7,
+      "kept": 7,
+      "in_pdf": 7
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 17,
+      "kept": 17,
+      "in_pdf": 17
+     },
+     "Link": {
+      "page": 10,
+      "kept": 10,
+      "in_pdf": 10
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "05-blog-post": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 965,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 2,
+      "kept": 2,
+      "in_pdf": 2
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "06-cards": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 12,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 13,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 693,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 13,
+      "kept": 12,
+      "in_pdf": 13
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "07-long-table": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 3648,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 100,
+      "kept": 100,
+      "in_pdf": 100
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "08-images": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 327,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  },
+  "09-languages": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 588,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 4,
+      "kept": 4,
+      "in_pdf": 4
+     },
+     "alts": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "TH": {
+      "page": 6,
+      "kept": 6,
+      "in_pdf": 6
+     },
+     "LI": {
+      "page": 9,
+      "kept": 9,
+      "in_pdf": 9
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     }
+    }
+   }
+  },
+  "10-script-chart": {
+   "ua": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "a": {
+    "passed": true,
+    "checks": {
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   },
+   "both": {
+    "passed": true,
+    "checks": {
+     "ua1": {
+      "passed": true,
+      "failed_rules": []
+     },
+     "2b": {
+      "passed": true,
+      "failed_rules": []
+     }
+    },
+    "text": {
+     "characters": 398,
+     "missing": 0
+    },
+    "tags": {
+     "headings": {
+      "page": 3,
+      "kept": 3,
+      "in_pdf": 3
+     },
+     "alts": {
+      "page": 1,
+      "kept": 1,
+      "in_pdf": 1
+     },
+     "TH": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "LI": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Link": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     },
+     "Table": {
+      "page": 0,
+      "kept": 0,
+      "in_pdf": 0
+     }
+    }
+   }
+  }
+ }
+}

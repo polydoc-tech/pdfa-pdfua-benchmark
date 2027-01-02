@@ -1,0 +1,32 @@
+{
+ "headings": [
+  [
+   "H1",
+   "Desk lamp L2"
+  ],
+  [
+   "H2",
+   "Made to be repaired"
+  ],
+  [
+   "H2",
+   "Dimensions"
+  ],
+  [
+   "H2",
+   "Colours"
+  ]
+ ],
+ "alts": [
+  "Lumen",
+  "Drawing of the lamp: a round foot, a thin arm with one joint, and a cone-shaped orange shade that casts light downwards",
+  "Orange shade",
+  "Blue shade",
+  "Green shade, sold out",
+  "Side view with dimensions: 48 centimetres high, 36 centimetres wide, the foot is 18 centimetres across"
+ ],
+ "TH": 0,
+ "LI": 0,
+ "Link": 0,
+ "Table": 0
+}
