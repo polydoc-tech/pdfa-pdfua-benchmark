@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+  <buildInformation>
+    <releaseDetails id="core" version="1.30.4" buildDate="2026-11-09T13:08:00Z"></releaseDetails>
+    <releaseDetails id="validation-model" version="1.30.4" buildDate="2026-11-09T13:11:00Z"></releaseDetails>
+    <releaseDetails id="apps" version="1.30.4" buildDate="2026-11-09T13:40:00Z"></releaseDetails>
+  </buildInformation>
+  <jobs>
+    <job>
+      <item size="98736">
+        <name>/run/pdf/gotenberg-aggressive/ua/01-council-minutes.pdf</name>
+      </item>
+      <validationReport jobEndStatus="normal" profileName="PDF/UA-1 validation profile" statement="PDF file is not compliant with Validation Profile requirements." isCompliant="false">
+        <details passedRules="105" failedRules="1" passedChecks="10178" failedChecks="6">
+          <rule specification="ISO 14289-1:2014" clause="7.1" testNumber="5" status="failed" failedChecks="6" tags="structure">
+            <description>All non-standard structure types shall be mapped to the nearest functionally equivalent standard type, as defined in ISO 32000-1:2008, 14.8.4, in the role map dictionary of the structure tree root. This mapping may be indirect; within the role map a non-standard type can map directly to another non-standard type, but eventually the mapping shall terminate at a standard type</description>
+            <object>SENonStandard</object>
+            <test>isNotMappedToStandardType == false</test>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](45 0 obj PDStructTreeRoot)/K[0](69 0 obj SEDocument Document)/K[6](79 0 obj SENonStruct NonStruct)/K[2](85 0 obj SEL L)/K[0](86 0 obj SELI LI)/K[1](88 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](45 0 obj PDStructTreeRoot)/K[0](69 0 obj SEDocument Document)/K[6](79 0 obj SENonStruct NonStruct)/K[2](85 0 obj SEL L)/K[1](91 0 obj SELI LI)/K[1](93 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](45 0 obj PDStructTreeRoot)/K[0](69 0 obj SEDocument Document)/K[6](79 0 obj SENonStruct NonStruct)/K[2](85 0 obj SEL L)/K[2](96 0 obj SELI LI)/K[1](98 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](45 0 obj PDStructTreeRoot)/K[0](69 0 obj SEDocument Document)/K[8](107 0 obj SENonStruct NonStruct)/K[1](111 0 obj SEP P)/K[0](112 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](45 0 obj PDStructTreeRoot)/K[0](69 0 obj SEDocument Document)/K[11](166 0 obj SENonStruct NonStruct)/K[4](175 0 obj SEP P)/K[0](176 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+            <check status="failed">
+              <context>root/document[0]/StructTreeRoot[0](45 0 obj PDStructTreeRoot)/K[0](69 0 obj SEDocument Document)/K[12](179 0 obj SENonStruct NonStruct)/K[2](226 0 obj SEP P)/K[0](227 0 obj SENonStandard Strong)</context>
+              <errorMessage>Non-standard structure type Strong is not mapped to a standard type</errorMessage>
+            </check>
+          </rule>
+        </details>
+      </validationReport>
+      <duration start="1798852248049" finish="1798852249706">00:00:01.657</duration>
+    </job>
+  </jobs>
+  <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0">
+    <validationReports compliant="0" nonCompliant="1" failedJobs="0">1</validationReports>
+    <featureReports failedJobs="0">0</featureReports>
+    <repairReports failedJobs="0">0</repairReports>
+    <duration start="1798852247951" finish="1798852249780">00:00:01.829</duration>
+  </batchSummary>
+</report>

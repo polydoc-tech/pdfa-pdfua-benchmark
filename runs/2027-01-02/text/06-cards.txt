@@ -1,0 +1,48 @@
+Service status, December 2026
+
+Harbour Hosting, report for customers
+
+The month in numbers
+Uptime
+
+99.97%
+
+13 minutes of downtime in 31 days
+
+Response time
+
+184 ms
+
+Median of all requests, 21 ms less than in November
+
+Tickets
+
+312
+
+Half of them answered within 40 minutes
+
+What happened
+Short outage on 9 December
+
+A faulty network card made 4 percent of the websites unreachable from 14:02 to 14:15. The card was replaced the same day.
+
+Planned work on 20 December
+
+The databases moved to new machines. Writing was paused for 90 seconds at 03:00.
+
+What is next
+A second network card in every machine, by the end of January
+Backups can be restored from the customer area
+The old control panel is switched off on 1 March 2027
+Plans and limits
+Small
+
+1 website, 10 GB, daily backup
+
+Medium
+
+5 websites, 50 GB, daily backup
+
+Large
+
+25 websites, 250 GB, hourly backup

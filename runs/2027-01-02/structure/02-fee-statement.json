@@ -1,0 +1,32 @@
+{
+ "headings": [
+  [
+   "H1",
+   "Statement of Fees"
+  ],
+  [
+   "H2",
+   "Summary of fees and interest"
+  ],
+  [
+   "H2",
+   "Detailed statement of fees paid on the account"
+  ],
+  [
+   "H2",
+   "Detail of interest paid on the account"
+  ],
+  [
+   "H2",
+   "Detail of interest earned on the account"
+  ]
+ ],
+ "alts": [
+  "Acme Bank",
+  "Common symbol for the statement of fees: a magnifying glass over a page with coins"
+ ],
+ "TH": 37,
+ "LI": 3,
+ "Link": 0,
+ "Table": 7
+}

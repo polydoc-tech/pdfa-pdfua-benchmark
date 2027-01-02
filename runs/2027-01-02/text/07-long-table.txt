@@ -1,0 +1,99 @@
+Bill of materials
+
+House at 14 Orchard Road, version 3. Prices in euros, without VAT.
+
+Materials by trade
+No.	Item	Supplier	Cost	Note
+Quantity	Price	Total
+1. Roof and walls
+1.01	Roof tiles	Holm & Co	39	82.69	3,224.91	
+1.02	Ridge tiles	Velten	76	161.88	12,302.88	Delivery in 3 weeks
+1.03	Roof battens	Ostrava Trade	23	241.07	5,544.61	
+1.04	Insulation boards		60	80.26	4,815.60	
+1.05	Vapour barrier	Holm & Co	7	159.45	1,116.15	Sample approved
+1.06	Gutter, zinc	Velten	44	238.64	10,500.16	
+1.07	Downpipe, zinc	Ostrava Trade	81	77.83	6,304.23	
+1.08	Facade paint		28	157.02	4,396.56	
+1.09	Primer	Holm & Co	65	236.21	15,353.65	Delivery in 3 weeks
+1.10	Scaffolding	Velten	12	75.40	904.80	
+1.11	Window sill, stone	Ostrava Trade	49	154.59	7,574.91	
+1.12	Sealing tape		86	233.78	20,105.08	Sample approved
+1.13	Flashing, lead-free	Holm & Co	33	72.97	2,408.01	
+1.14	Snow guard	Velten	70	152.16	10,651.20	
+Subtotal 1	105,202.75	
+2. Windows and doors
+2.01	Window, 90 x 120 cm	Ostrava Trade	17	231.35	3,932.95	
+2.02	Window, 60 x 60 cm		54	70.54	3,809.16	Delivery in 3 weeks
+2.03	Roof window	Holm & Co	91	149.73	13,625.43	
+2.04	Front door	Velten	38	228.92	8,698.96	
+2.05	Inner door, oak	Ostrava Trade	75	68.11	5,108.25	Sample approved
+2.06	Inner door, glass		22	147.30	3,240.60	
+2.07	Door frame	Holm & Co	59	226.49	13,362.91	
+2.08	Door handle	Velten	6	65.68	394.08	
+2.09	Lock cylinder	Ostrava Trade	43	144.87	6,229.41	Delivery in 3 weeks
+2.10	Window handle		80	224.06	17,924.80	
+2.11	Shutter	Holm & Co	27	63.25	1,707.75	
+2.12	Insect screen	Velten	64	142.44	9,116.16	Sample approved
+Subtotal 2	87,150.46	
+3. Heating and water
+3.01	Heat pump	Ostrava Trade	11	221.63	2,437.93	
+3.02	Buffer tank, 300 l		48	60.82	2,919.36	
+3.03	Radiator, 60 x 100 cm	Holm & Co	85	140.01	11,900.85	
+3.04	Floor heating pipe	Velten	32	219.20	7,014.40	Delivery in 3 weeks
+3.05	Copper pipe, 15 mm	Ostrava Trade	69	58.39	4,028.91	
+3.06	Copper pipe, 22 mm		16	137.58	2,201.28	
+3.07	Pipe insulation	Holm & Co	53	216.77	11,488.81	Sample approved
+3.08	Thermostat	Velten	90	55.96	5,036.40	
+3.09	Mixer tap	Ostrava Trade	37	135.15	5,000.55	
+3.10	Wash basin		74	214.34	15,861.16	
+3.11	Shower tray	Holm & Co	21	53.53	1,124.13	Delivery in 3 weeks
+3.12	Toilet	Velten	58	132.72	7,697.76	
+3.13	Water meter	Ostrava Trade	5	211.91	1,059.55	
+3.14	Shut-off valve		42	51.10	2,146.20	Sample approved
+3.15	Expansion vessel	Holm & Co	79	130.29	10,292.91	
+Subtotal 3	90,210.20	
+4. Electrics
+4.01	Consumer unit	Velten	26	209.48	5,446.48	
+4.02	Circuit breaker, 16 A	Ostrava Trade	63	48.67	3,066.21	
+4.03	Residual current device		10	127.86	1,278.60	Delivery in 3 weeks
+4.04	Cable, 3 x 1.5 mm	Holm & Co	47	207.05	9,731.35	
+4.05	Cable, 3 x 2.5 mm	Velten	84	46.24	3,884.16	
+4.06	Cable, 5 x 10 mm	Ostrava Trade	31	125.43	3,888.33	Sample approved
+4.07	Socket, double		68	204.62	13,914.16	
+4.08	Light switch	Holm & Co	15	43.81	657.15	
+4.09	Junction box	Velten	52	123.00	6,396.00	
+4.10	Ceiling lamp	Ostrava Trade	89	202.19	17,994.91	Delivery in 3 weeks
+4.11	Outdoor lamp		36	41.38	1,489.68	
+4.12	Smoke alarm	Holm & Co	73	120.57	8,801.61	
+4.13	Network socket	Velten	20	199.76	3,995.20	Sample approved
+4.14	Doorbell	Ostrava Trade	57	38.95	2,220.15	
+Subtotal 4	82,763.99	
+5. Floors and walls inside
+5.01	Oak floorboards		4	118.14	472.56	
+5.02	Impact sound mat	Holm & Co	41	197.33	8,090.53	
+5.03	Skirting board	Velten	78	36.52	2,848.56	Delivery in 3 weeks
+5.04	Floor tiles	Ostrava Trade	25	115.71	2,892.75	
+5.05	Wall tiles		62	194.90	12,083.80	
+5.06	Tile adhesive	Holm & Co	9	34.09	306.81	Sample approved
+5.07	Grout	Velten	46	113.28	5,210.88	
+5.08	Plasterboard	Ostrava Trade	83	192.47	15,975.01	
+5.09	Metal stud		30	31.66	949.80	
+5.10	Filler	Holm & Co	67	110.85	7,426.95	Delivery in 3 weeks
+5.11	Wall paint, white	Velten	14	190.04	2,660.56	
+5.12	Wall paint, grey	Ostrava Trade	51	29.23	1,490.73	
+5.13	Stair tread		88	108.42	9,540.96	Sample approved
+5.14	Handrail	Holm & Co	35	187.61	6,566.35	
+Subtotal 5	76,516.25	
+6. Outside
+6.01	Paving stones	Velten	72	26.80	1,929.60	
+6.02	Gravel	Ostrava Trade	19	105.99	2,013.81	
+6.03	Kerb stone		56	185.18	10,370.08	Delivery in 3 weeks
+6.04	Garden gate	Holm & Co	3	24.37	73.11	
+6.05	Fence panel	Velten	40	103.56	4,142.40	
+6.06	Fence post	Ostrava Trade	77	182.75	14,071.75	Sample approved
+6.07	Concrete, ready-mixed		24	21.94	526.56	
+6.08	Rain barrel	Holm & Co	61	101.13	6,168.93	
+6.09	Topsoil	Velten	8	180.32	1,442.56	
+6.10	Hedge plants	Ostrava Trade	45	19.51	877.95	Delivery in 3 weeks
+Subtotal 6	41,616.75	
+Total	483,460.40	
